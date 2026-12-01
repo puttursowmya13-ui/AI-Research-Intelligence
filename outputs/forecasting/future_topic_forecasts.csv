@@ -1,0 +1,550 @@
+topic,year,predicted_percentage,selected_model
+AI and HR Technologies,2026,0.8314,Linear Regression
+AI and HR Technologies,2027,0.9133,Linear Regression
+AI and HR Technologies,2028,0.9952,Linear Regression
+AI in Service Interactions,2026,1.435,Linear Regression
+AI in Service Interactions,2027,1.5609,Linear Regression
+AI in Service Interactions,2028,1.6868,Linear Regression
+AI in cancer detection,2026,7.899,Linear Regression
+AI in cancer detection,2027,8.3928,Linear Regression
+AI in cancer detection,2028,8.8865,Linear Regression
+AI-based Problem Solving and Planning,2026,0.8001,Linear Regression
+AI-based Problem Solving and Planning,2027,0.6703,Linear Regression
+AI-based Problem Solving and Planning,2028,0.5405,Linear Regression
+Access Control and Trust,2026,0.2718,Linear Regression
+Access Control and Trust,2027,0.2239,Linear Regression
+Access Control and Trust,2028,0.1759,Linear Regression
+Adaptive Control of Nonlinear Systems,2026,0.0961,Linear Regression
+Adaptive Control of Nonlinear Systems,2027,0.0722,Linear Regression
+Adaptive Control of Nonlinear Systems,2028,0.0482,Linear Regression
+Adaptive Dynamic Programming Control,2026,0.7634,Linear Regression
+Adaptive Dynamic Programming Control,2027,0.8174,Linear Regression
+Adaptive Dynamic Programming Control,2028,0.8713,Linear Regression
+Advanced Algebra and Logic,2026,0.188,Linear Regression
+Advanced Algebra and Logic,2027,0.0462,Linear Regression
+Advanced Algebra and Logic,2028,0.0,Linear Regression
+Advanced Bandit Algorithms Research,2026,0.3761,Linear Regression
+Advanced Bandit Algorithms Research,2027,0.3621,Linear Regression
+Advanced Bandit Algorithms Research,2028,0.3482,Linear Regression
+Advanced Clustering Algorithms Research,2026,1.2411,Linear Regression
+Advanced Clustering Algorithms Research,2027,0.8317,Linear Regression
+Advanced Clustering Algorithms Research,2028,0.4222,Linear Regression
+Advanced Computational Techniques and Applications,2026,0.0,Linear Regression
+Advanced Computational Techniques and Applications,2027,0.0,Linear Regression
+Advanced Computational Techniques and Applications,2028,0.0,Linear Regression
+Advanced Control Systems Design,2026,0.0762,Linear Regression
+Advanced Control Systems Design,2027,0.0123,Linear Regression
+Advanced Control Systems Design,2028,0.0,Linear Regression
+Advanced Database Systems and Queries,2026,0.0484,Linear Regression
+Advanced Database Systems and Queries,2027,0.0,Linear Regression
+Advanced Database Systems and Queries,2028,0.0,Linear Regression
+Advanced Graph Neural Networks,2026,2.751,Linear Regression
+Advanced Graph Neural Networks,2027,2.9629,Linear Regression
+Advanced Graph Neural Networks,2028,3.1748,Linear Regression
+Advanced Graph Theory Research,2026,0.0,Linear Regression
+Advanced Graph Theory Research,2027,0.0,Linear Regression
+Advanced Graph Theory Research,2028,0.0,Linear Regression
+Advanced Memory and Neural Computing,2026,0.5879,Linear Regression
+Advanced Memory and Neural Computing,2027,0.576,Linear Regression
+Advanced Memory and Neural Computing,2028,0.564,Linear Regression
+Advanced Multi-Objective Optimization Algorithms,2026,1.2675,Linear Regression
+Advanced Multi-Objective Optimization Algorithms,2027,1.2755,Linear Regression
+Advanced Multi-Objective Optimization Algorithms,2028,1.2836,Linear Regression
+Advanced Neural Network Applications,2026,5.7252,Linear Regression
+Advanced Neural Network Applications,2027,6.1929,Linear Regression
+Advanced Neural Network Applications,2028,6.6606,Linear Regression
+Advanced Optimization Algorithms Research,2026,0.5957,Linear Regression
+Advanced Optimization Algorithms Research,2027,0.5318,Linear Regression
+Advanced Optimization Algorithms Research,2028,0.4679,Linear Regression
+Advanced Sensor and Control Systems,2026,0.1599,Linear Regression
+Advanced Sensor and Control Systems,2027,0.13,Linear Regression
+Advanced Sensor and Control Systems,2028,0.1,Linear Regression
+Advanced Statistical Methods and Models,2026,0.2761,Linear Regression
+Advanced Statistical Methods and Models,2027,0.2621,Linear Regression
+Advanced Statistical Methods and Models,2028,0.2482,Linear Regression
+Advanced Text Analysis Techniques,2026,1.6241,Linear Regression
+Advanced Text Analysis Techniques,2027,1.4284,Linear Regression
+Advanced Text Analysis Techniques,2028,1.2327,Linear Regression
+Adversarial Robustness in Machine Learning,2026,4.2052,Linear Regression
+Adversarial Robustness in Machine Learning,2027,4.6229,Linear Regression
+Adversarial Robustness in Machine Learning,2028,5.0406,Linear Regression
+Anomaly Detection Techniques and Applications,2026,2.255,Linear Regression
+Anomaly Detection Techniques and Applications,2027,2.331,Linear Regression
+Anomaly Detection Techniques and Applications,2028,2.407,Linear Regression
+Antenna Design and Optimization,2026,0.4363,Linear Regression
+Antenna Design and Optimization,2027,0.4124,Linear Regression
+Antenna Design and Optimization,2028,0.3885,Linear Regression
+Artificial Immune Systems Applications,2026,0.5282,Linear Regression
+Artificial Immune Systems Applications,2027,0.3664,Linear Regression
+Artificial Immune Systems Applications,2028,0.2046,Linear Regression
+Artificial Intelligence Applications,2026,8.2658,Linear Regression
+Artificial Intelligence Applications,2027,8.9572,Linear Regression
+Artificial Intelligence Applications,2028,9.6486,Linear Regression
+Artificial Intelligence in Education,2026,2.0982,Linear Regression
+Artificial Intelligence in Education,2027,2.298,Linear Regression
+Artificial Intelligence in Education,2028,2.4978,Linear Regression
+Artificial Intelligence in Games,2026,1.743,Linear Regression
+Artificial Intelligence in Games,2027,1.7371,Linear Regression
+Artificial Intelligence in Games,2028,1.7311,Linear Regression
+Artificial Intelligence in Healthcare,2026,3.6748,Linear Regression
+Artificial Intelligence in Healthcare,2027,3.7209,Linear Regression
+Artificial Intelligence in Healthcare,2028,3.7671,Linear Regression
+Artificial Intelligence in Healthcare and Education,2026,3.6533,Linear Regression
+Artificial Intelligence in Healthcare and Education,2027,3.979,Linear Regression
+Artificial Intelligence in Healthcare and Education,2028,4.3047,Linear Regression
+Artificial Intelligence in Law,2026,0.9832,Linear Regression
+Artificial Intelligence in Law,2027,1.0571,Linear Regression
+Artificial Intelligence in Law,2028,1.131,Linear Regression
+Authorship Attribution and Profiling,2026,0.6521,Linear Regression
+Authorship Attribution and Profiling,2027,0.5942,Linear Regression
+Authorship Attribution and Profiling,2028,0.5363,Linear Regression
+Autonomous Vehicle Technology and Safety,2026,0.5797,Linear Regression
+Autonomous Vehicle Technology and Safety,2027,0.6197,Linear Regression
+Autonomous Vehicle Technology and Safety,2028,0.6597,Linear Regression
+Bayesian Methods and Mixture Models,2026,0.6768,Linear Regression
+Bayesian Methods and Mixture Models,2027,0.4532,Linear Regression
+Bayesian Methods and Mixture Models,2028,0.2295,Linear Regression
+Bayesian Modeling and Causal Inference,2026,0.4682,Linear Regression
+Bayesian Modeling and Causal Inference,2027,0.3464,Linear Regression
+Bayesian Modeling and Causal Inference,2028,0.2246,Linear Regression
+Big Data Technologies and Applications,2026,0.2439,Linear Regression
+Big Data Technologies and Applications,2027,0.2279,Linear Regression
+Big Data Technologies and Applications,2028,0.2119,Linear Regression
+Biomedical Text Mining and Ontologies,2026,0.0165,Linear Regression
+Biomedical Text Mining and Ontologies,2027,0.0,Linear Regression
+Biomedical Text Mining and Ontologies,2028,0.0,Linear Regression
+Biometric Identification and Security,2026,0.6476,Linear Regression
+Biometric Identification and Security,2027,0.6956,Linear Regression
+Biometric Identification and Security,2028,0.7436,Linear Regression
+Cell Image Analysis Techniques,2026,0.9555,Linear Regression
+Cell Image Analysis Techniques,2027,1.0114,Linear Regression
+Cell Image Analysis Techniques,2028,1.0674,Linear Regression
+Cloud Data Security Solutions,2026,0.5557,Linear Regression
+Cloud Data Security Solutions,2027,0.5018,Linear Regression
+Cloud Data Security Solutions,2028,0.4479,Linear Regression
+Cognitive Computing and Networks,2026,0.3718,Linear Regression
+Cognitive Computing and Networks,2027,0.3338,Linear Regression
+Cognitive Computing and Networks,2028,0.2959,Linear Regression
+Cognitive Radio Networks and Spectrum Sensing,2026,1.0357,Linear Regression
+Cognitive Radio Networks and Spectrum Sensing,2027,1.1117,Linear Regression
+Cognitive Radio Networks and Spectrum Sensing,2028,1.1877,Linear Regression
+Cognitive Science and Mapping,2026,0.0,Linear Regression
+Cognitive Science and Mapping,2027,0.0,Linear Regression
+Cognitive Science and Mapping,2028,0.0,Linear Regression
+Complex Network Analysis Techniques,2026,0.4122,Linear Regression
+Complex Network Analysis Techniques,2027,0.3743,Linear Regression
+Complex Network Analysis Techniques,2028,0.3364,Linear Regression
+Complex Systems and Dynamics,2026,0.0,Linear Regression
+Complex Systems and Dynamics,2027,0.0,Linear Regression
+Complex Systems and Dynamics,2028,0.0,Linear Regression
+Complexity and Algorithms in Graphs,2026,0.156,Linear Regression
+Complexity and Algorithms in Graphs,2027,0.1121,Linear Regression
+Complexity and Algorithms in Graphs,2028,0.0681,Linear Regression
+Computational and Text Analysis Methods,2026,1.708,Linear Regression
+Computational and Text Analysis Methods,2027,1.6662,Linear Regression
+Computational and Text Analysis Methods,2028,1.6243,Linear Regression
+Computer Science and Engineering,2026,0.7876,Linear Regression
+Computer Science and Engineering,2027,0.7856,Linear Regression
+Computer Science and Engineering,2028,0.7837,Linear Regression
+Constraint Satisfaction and Optimization,2026,0.0842,Linear Regression
+Constraint Satisfaction and Optimization,2027,0.0,Linear Regression
+Constraint Satisfaction and Optimization,2028,0.0,Linear Regression
+Context-Aware Activity Recognition Systems,2026,0.4558,Linear Regression
+Context-Aware Activity Recognition Systems,2027,0.4718,Linear Regression
+Context-Aware Activity Recognition Systems,2028,0.4878,Linear Regression
+Control Systems and Identification,2026,0.488,Linear Regression
+Control Systems and Identification,2027,0.3761,Linear Regression
+Control Systems and Identification,2028,0.2643,Linear Regression
+Cryptography and Data Security,2026,0.9514,Linear Regression
+Cryptography and Data Security,2027,1.0034,Linear Regression
+Cryptography and Data Security,2028,1.0553,Linear Regression
+Cybernetics and Technology in Society,2026,1.2951,Linear Regression
+Cybernetics and Technology in Society,2027,1.391,Linear Regression
+Cybernetics and Technology in Society,2028,1.487,Linear Regression
+Data Management and Algorithms,2026,0.1042,Linear Regression
+Data Management and Algorithms,2027,0.0083,Linear Regression
+Data Management and Algorithms,2028,0.0,Linear Regression
+Data Mining Algorithms and Applications,2026,0.2801,Linear Regression
+Data Mining Algorithms and Applications,2027,0.2302,Linear Regression
+Data Mining Algorithms and Applications,2028,0.1803,Linear Regression
+Data Mining and Machine Learning Applications,2026,3.5716,Linear Regression
+Data Mining and Machine Learning Applications,2027,3.2941,Linear Regression
+Data Mining and Machine Learning Applications,2028,3.0166,Linear Regression
+Data Quality and Management,2026,0.0363,Linear Regression
+Data Quality and Management,2027,0.0,Linear Regression
+Data Quality and Management,2028,0.0,Linear Regression
+Data Stream Mining Techniques,2026,0.7995,Linear Regression
+Data Stream Mining Techniques,2027,0.8095,Linear Regression
+Data Stream Mining Techniques,2028,0.8195,Linear Regression
+Decision Support System Applications,2026,0.7404,Linear Regression
+Decision Support System Applications,2027,0.5008,Linear Regression
+Decision Support System Applications,2028,0.2611,Linear Regression
+Digital Games and Media,2026,0.2719,Linear Regression
+Digital Games and Media,2027,0.2739,Linear Regression
+Digital Games and Media,2028,0.2759,Linear Regression
+Digital Humanities and Scholarship,2026,0.6558,Linear Regression
+Digital Humanities and Scholarship,2027,0.6219,Linear Regression
+Digital Humanities and Scholarship,2028,0.5879,Linear Regression
+Digital Imaging for Blood Diseases,2026,0.7716,Linear Regression
+Digital Imaging for Blood Diseases,2027,0.8236,Linear Regression
+Digital Imaging for Blood Diseases,2028,0.8756,Linear Regression
+Digital Marketing and Social Media,2026,0.3438,Linear Regression
+Digital Marketing and Social Media,2027,0.3079,Linear Regression
+Digital Marketing and Social Media,2028,0.2719,Linear Regression
+Digital Media Forensic Detection,2026,1.2389,Linear Regression
+Digital Media Forensic Detection,2027,1.3588,Linear Regression
+Digital Media Forensic Detection,2028,1.4787,Linear Regression
+Digital Radiography and Breast Imaging,2026,0.5755,Linear Regression
+Digital Radiography and Breast Imaging,2027,0.6214,Linear Regression
+Digital Radiography and Breast Imaging,2028,0.6674,Linear Regression
+Digital Transformation in Industry,2026,0.116,Linear Regression
+Digital Transformation in Industry,2027,0.092,Linear Regression
+Digital Transformation in Industry,2028,0.068,Linear Regression
+"Digitalization, Law, and Regulation",2026,4.333,Linear Regression
+"Digitalization, Law, and Regulation",2027,4.7387,Linear Regression
+"Digitalization, Law, and Regulation",2028,5.1444,Linear Regression
+Distributed Control Multi-Agent Systems,2026,0.436,Linear Regression
+Distributed Control Multi-Agent Systems,2027,0.3621,Linear Regression
+Distributed Control Multi-Agent Systems,2028,0.2882,Linear Regression
+Distributed Sensor Networks and Detection Algorithms,2026,0.1641,Linear Regression
+Distributed Sensor Networks and Detection Algorithms,2027,0.1381,Linear Regression
+Distributed Sensor Networks and Detection Algorithms,2028,0.1121,Linear Regression
+Diverse Interdisciplinary Research Studies,2026,0.124,Linear Regression
+Diverse Interdisciplinary Research Studies,2027,0.098,Linear Regression
+Diverse Interdisciplinary Research Studies,2028,0.0721,Linear Regression
+Domain Adaptation and Few-Shot Learning,2026,6.1647,Linear Regression
+Domain Adaptation and Few-Shot Learning,2027,6.6624,Linear Regression
+Domain Adaptation and Few-Shot Learning,2028,7.1601,Linear Regression
+E-Government and Public Services,2026,0.6675,Linear Regression
+E-Government and Public Services,2027,0.7054,Linear Regression
+E-Government and Public Services,2028,0.7434,Linear Regression
+EEG and Brain-Computer Interfaces,2026,0.5399,Linear Regression
+EEG and Brain-Computer Interfaces,2027,0.54,Linear Regression
+EEG and Brain-Computer Interfaces,2028,0.54,Linear Regression
+Earthquake Detection and Analysis,2026,0.3478,Linear Regression
+Earthquake Detection and Analysis,2027,0.3558,Linear Regression
+Earthquake Detection and Analysis,2028,0.3638,Linear Regression
+Edcuational Technology Systems,2026,1.0766,Linear Regression
+Edcuational Technology Systems,2027,0.823,Linear Regression
+Edcuational Technology Systems,2028,0.5693,Linear Regression
+Educational Technology and Assessment,2026,0.252,Linear Regression
+Educational Technology and Assessment,2027,0.214,Linear Regression
+Educational Technology and Assessment,2028,0.1761,Linear Regression
+Educational Technology and E-Learning,2026,0.2359,Linear Regression
+Educational Technology and E-Learning,2027,0.2319,Linear Regression
+Educational Technology and E-Learning,2028,0.2279,Linear Regression
+Educational Technology and Pedagogy,2026,0.4439,Linear Regression
+Educational Technology and Pedagogy,2027,0.4779,Linear Regression
+Educational Technology and Pedagogy,2028,0.5119,Linear Regression
+Emotion and Mood Recognition,2026,8.4959,Linear Regression
+Emotion and Mood Recognition,2027,8.8857,Linear Regression
+Emotion and Mood Recognition,2028,9.2756,Linear Regression
+"Epistemology, Ethics, and Metaphysics",2026,0.6039,Linear Regression
+"Epistemology, Ethics, and Metaphysics",2027,0.6279,Linear Regression
+"Epistemology, Ethics, and Metaphysics",2028,0.6519,Linear Regression
+Ethics and Social Impacts of AI,2026,12.6515,Linear Regression
+Ethics and Social Impacts of AI,2027,13.7906,Linear Regression
+Ethics and Social Impacts of AI,2028,14.9297,Linear Regression
+Ethics in Business and Education,2026,0.8274,Linear Regression
+Ethics in Business and Education,2027,0.9054,Linear Regression
+Ethics in Business and Education,2028,0.9833,Linear Regression
+Evolutionary Algorithms and Applications,2026,0.752,Linear Regression
+Evolutionary Algorithms and Applications,2027,0.5442,Linear Regression
+Evolutionary Algorithms and Applications,2028,0.3365,Linear Regression
+Explainable Artificial Intelligence (XAI),2026,4.9137,Linear Regression
+Explainable Artificial Intelligence (XAI),2027,5.4093,Linear Regression
+Explainable Artificial Intelligence (XAI),2028,5.905,Linear Regression
+Face and Expression Recognition,2026,1.7476,Linear Regression
+Face and Expression Recognition,2027,1.7157,Linear Regression
+Face and Expression Recognition,2028,1.6838,Linear Regression
+Face recognition and analysis,2026,2.2707,Linear Regression
+Face recognition and analysis,2027,2.4326,Linear Regression
+Face recognition and analysis,2028,2.5945,Linear Regression
+Fault Detection and Control Systems,2026,0.6159,Linear Regression
+Fault Detection and Control Systems,2027,0.622,Linear Regression
+Fault Detection and Control Systems,2028,0.628,Linear Regression
+Financial Distress and Bankruptcy Prediction,2026,0.6798,Linear Regression
+Financial Distress and Bankruptcy Prediction,2027,0.7298,Linear Regression
+Financial Distress and Bankruptcy Prediction,2028,0.7798,Linear Regression
+Fuzzy Logic and Control Systems,2026,0.1329,Linear Regression
+Fuzzy Logic and Control Systems,2027,0.0,Linear Regression
+Fuzzy Logic and Control Systems,2028,0.0,Linear Regression
+Fuzzy and Soft Set Theory,2026,0.236,Linear Regression
+Fuzzy and Soft Set Theory,2027,0.232,Linear Regression
+Fuzzy and Soft Set Theory,2028,0.228,Linear Regression
+Gaussian Processes and Bayesian Inference,2026,0.4562,Linear Regression
+Gaussian Processes and Bayesian Inference,2027,0.3524,Linear Regression
+Gaussian Processes and Bayesian Inference,2028,0.2485,Linear Regression
+Gene expression and cancer classification,2026,0.0,Linear Regression
+Gene expression and cancer classification,2027,0.0,Linear Regression
+Gene expression and cancer classification,2028,0.0,Linear Regression
+Graph Theory and Algorithms,2026,0.868,Linear Regression
+Graph Theory and Algorithms,2027,0.8861,Linear Regression
+Graph Theory and Algorithms,2028,0.9041,Linear Regression
+Hate Speech and Cyberbullying Detection,2026,4.837,Linear Regression
+Hate Speech and Cyberbullying Detection,2027,5.1767,Linear Regression
+Hate Speech and Cyberbullying Detection,2028,5.5165,Linear Regression
+Heart Rate Variability and Autonomic Control,2026,0.3798,Linear Regression
+Heart Rate Variability and Autonomic Control,2027,0.3698,Linear Regression
+Heart Rate Variability and Autonomic Control,2028,0.3598,Linear Regression
+Human Pose and Action Recognition,2026,0.1639,Linear Regression
+Human Pose and Action Recognition,2027,0.1479,Linear Regression
+Human Pose and Action Recognition,2028,0.132,Linear Regression
+Hydrological Forecasting Using AI,2026,0.2759,Linear Regression
+Hydrological Forecasting Using AI,2027,0.2819,Linear Regression
+Hydrological Forecasting Using AI,2028,0.2879,Linear Regression
+Image Retrieval and Classification Techniques,2026,0.5159,Linear Regression
+Image Retrieval and Classification Techniques,2027,0.4719,Linear Regression
+Image Retrieval and Classification Techniques,2028,0.428,Linear Regression
+Imbalanced Data Classification Techniques,2026,3.0387,Linear Regression
+Imbalanced Data Classification Techniques,2027,3.1887,Linear Regression
+Imbalanced Data Classification Techniques,2028,3.3387,Linear Regression
+Impact of AI and Big Data on Business and Society,2026,2.2227,Linear Regression
+Impact of AI and Big Data on Business and Society,2027,2.4265,Linear Regression
+Impact of AI and Big Data on Business and Society,2028,2.6304,Linear Regression
+Industrial Technology and Control Systems,2026,0.0562,Linear Regression
+Industrial Technology and Control Systems,2027,0.0222,Linear Regression
+Industrial Technology and Control Systems,2028,0.0,Linear Regression
+Inertial Sensor and Navigation,2026,0.0,Linear Regression
+Inertial Sensor and Navigation,2027,0.0,Linear Regression
+Inertial Sensor and Navigation,2028,0.0,Linear Regression
+Information Retrieval and Search Behavior,2026,0.4002,Linear Regression
+Information Retrieval and Search Behavior,2027,0.3303,Linear Regression
+Information Retrieval and Search Behavior,2028,0.2604,Linear Regression
+Intelligent Tutoring Systems and Adaptive Learning,2026,1.7153,Linear Regression
+Intelligent Tutoring Systems and Adaptive Learning,2027,1.7113,Linear Regression
+Intelligent Tutoring Systems and Adaptive Learning,2028,1.7074,Linear Regression
+Internet Traffic Analysis and Secure E-voting,2026,1.112,Linear Regression
+Internet Traffic Analysis and Secure E-voting,2027,1.0341,Linear Regression
+Internet Traffic Analysis and Secure E-voting,2028,0.9562,Linear Regression
+Internet of Things and AI,2026,0.8555,Linear Regression
+Internet of Things and AI,2027,0.9315,Linear Regression
+Internet of Things and AI,2028,1.0074,Linear Regression
+IoT and Edge/Fog Computing,2026,1.599,Linear Regression
+IoT and Edge/Fog Computing,2027,1.7389,Linear Regression
+IoT and Edge/Fog Computing,2028,1.8788,Linear Regression
+"Law, AI, and Intellectual Property",2026,1.7826,Linear Regression
+"Law, AI, and Intellectual Property",2027,1.9465,Linear Regression
+"Law, AI, and Intellectual Property",2028,2.1103,Linear Regression
+Lexicography and Language Studies,2026,0.0,Linear Regression
+Lexicography and Language Studies,2027,0.0,Linear Regression
+Lexicography and Language Studies,2028,0.0,Linear Regression
+Library Science and Information Systems,2026,0.0,Linear Regression
+Library Science and Information Systems,2027,0.0,Linear Regression
+Library Science and Information Systems,2028,0.0,Linear Regression
+Linguistic research and analysis,2026,0.1962,Linear Regression
+Linguistic research and analysis,2027,0.1523,Linear Regression
+Linguistic research and analysis,2028,0.1084,Linear Regression
+"Logic, Reasoning, and Knowledge",2026,0.5484,Linear Regression
+"Logic, Reasoning, and Knowledge",2027,0.1469,Linear Regression
+"Logic, Reasoning, and Knowledge",2028,0.0,Linear Regression
+"Logic, programming, and type systems",2026,0.1758,Linear Regression
+"Logic, programming, and type systems",2027,0.1618,Linear Regression
+"Logic, programming, and type systems",2028,0.1479,Linear Regression
+Lung Cancer Diagnosis and Treatment,2026,0.8195,Linear Regression
+Lung Cancer Diagnosis and Treatment,2027,0.8594,Linear Regression
+Lung Cancer Diagnosis and Treatment,2028,0.8994,Linear Regression
+Machine Learning and Algorithms,2026,0.4926,Linear Regression
+Machine Learning and Algorithms,2027,0.3049,Linear Regression
+Machine Learning and Algorithms,2028,0.1172,Linear Regression
+Machine Learning and Data Classification,2026,2.819,Linear Regression
+Machine Learning and Data Classification,2027,2.7891,Linear Regression
+Machine Learning and Data Classification,2028,2.7593,Linear Regression
+Machine Learning and ELM,2026,0.0,Linear Regression
+Machine Learning and ELM,2027,0.0,Linear Regression
+Machine Learning and ELM,2028,0.0,Linear Regression
+Machine Learning in Healthcare,2026,2.423,Linear Regression
+Machine Learning in Healthcare,2027,2.557,Linear Regression
+Machine Learning in Healthcare,2028,2.691,Linear Regression
+Markov Chains and Monte Carlo Methods,2026,0.1802,Linear Regression
+Markov Chains and Monte Carlo Methods,2027,0.1303,Linear Regression
+Markov Chains and Monte Carlo Methods,2028,0.0804,Linear Regression
+Medical Image Segmentation Techniques,2026,1.2953,Linear Regression
+Medical Image Segmentation Techniques,2027,1.3513,Linear Regression
+Medical Image Segmentation Techniques,2028,1.4073,Linear Regression
+Mental Health via Writing,2026,0.6639,Linear Regression
+Mental Health via Writing,2027,0.6879,Linear Regression
+Mental Health via Writing,2028,0.7119,Linear Regression
+Metaheuristic Optimization Algorithms Research,2026,4.1642,Linear Regression
+Metaheuristic Optimization Algorithms Research,2027,3.5091,Linear Regression
+Metaheuristic Optimization Algorithms Research,2028,2.854,Linear Regression
+Misinformation and Its Impacts,2026,1.0593,Linear Regression
+Misinformation and Its Impacts,2027,1.1493,Linear Regression
+Misinformation and Its Impacts,2028,1.2392,Linear Regression
+Modular Robots and Swarm Intelligence,2026,0.3517,Linear Regression
+Modular Robots and Swarm Intelligence,2027,0.3538,Linear Regression
+Modular Robots and Swarm Intelligence,2028,0.3558,Linear Regression
+Multi-Agent Systems and Negotiation,2026,0.3966,Linear Regression
+Multi-Agent Systems and Negotiation,2027,0.1229,Linear Regression
+Multi-Agent Systems and Negotiation,2028,0.0,Linear Regression
+Multi-Criteria Decision Making,2026,0.2722,Linear Regression
+Multi-Criteria Decision Making,2027,0.2442,Linear Regression
+Multi-Criteria Decision Making,2028,0.2163,Linear Regression
+Multimodal Machine Learning Applications,2026,1.4829,Linear Regression
+Multimodal Machine Learning Applications,2027,1.6268,Linear Regression
+Multimodal Machine Learning Applications,2028,1.7707,Linear Regression
+Music and Audio Processing,2026,1.3276,Linear Regression
+Music and Audio Processing,2027,1.4056,Linear Regression
+Music and Audio Processing,2028,1.4836,Linear Regression
+Natural Language Processing Techniques,2026,5.5155,Linear Regression
+Natural Language Processing Techniques,2027,4.9923,Linear Regression
+Natural Language Processing Techniques,2028,4.4691,Linear Regression
+Network Security and Intrusion Detection,2026,1.2635,Linear Regression
+Network Security and Intrusion Detection,2027,1.3274,Linear Regression
+Network Security and Intrusion Detection,2028,1.3914,Linear Regression
+Neural Networks and Applications,2026,2.4482,Linear Regression
+Neural Networks and Applications,2027,2.0568,Linear Regression
+Neural Networks and Applications,2028,1.6653,Linear Regression
+Neural Networks and Reservoir Computing,2026,1.3235,Linear Regression
+Neural Networks and Reservoir Computing,2027,1.3975,Linear Regression
+Neural Networks and Reservoir Computing,2028,1.4715,Linear Regression
+Online Learning and Analytics,2026,1.4912,Linear Regression
+Online Learning and Analytics,2027,1.5531,Linear Regression
+Online Learning and Analytics,2028,1.6151,Linear Regression
+Optimal Experimental Design Methods,2026,0.0682,Linear Regression
+Optimal Experimental Design Methods,2027,0.0462,Linear Regression
+Optimal Experimental Design Methods,2028,0.0242,Linear Regression
+Optimization and Variational Analysis,2026,0.2039,Linear Regression
+Optimization and Variational Analysis,2027,0.1979,Linear Regression
+Optimization and Variational Analysis,2028,0.1919,Linear Regression
+Philosophy and Theoretical Science,2026,0.3879,Linear Regression
+Philosophy and Theoretical Science,2027,0.356,Linear Regression
+Philosophy and Theoretical Science,2028,0.324,Linear Regression
+Philosophy of Biology and Scientific Explanation,2026,0.3318,Linear Regression
+Philosophy of Biology and Scientific Explanation,2027,0.3538,Linear Regression
+Philosophy of Biology and Scientific Explanation,2028,0.3758,Linear Regression
+Phonetics and Phonology Research,2026,0.1684,Linear Regression
+Phonetics and Phonology Research,2027,0.0465,Linear Regression
+Phonetics and Phonology Research,2028,0.0,Linear Regression
+"Privacy, Security, and Data Protection",2026,1.1196,Linear Regression
+"Privacy, Security, and Data Protection",2027,1.0098,Linear Regression
+"Privacy, Security, and Data Protection",2028,0.9,Linear Regression
+Privacy-Preserving Technologies in Data,2026,8.8877,Linear Regression
+Privacy-Preserving Technologies in Data,2027,9.4495,Linear Regression
+Privacy-Preserving Technologies in Data,2028,10.0113,Linear Regression
+"Psychiatry, Mental Health, Neuroscience",2026,0.5237,Linear Regression
+"Psychiatry, Mental Health, Neuroscience",2027,0.4978,Linear Regression
+"Psychiatry, Mental Health, Neuroscience",2028,0.4718,Linear Regression
+Radar Systems and Signal Processing,2026,0.3158,Linear Regression
+Radar Systems and Signal Processing,2027,0.2119,Linear Regression
+Radar Systems and Signal Processing,2028,0.108,Linear Regression
+Radiomics and Machine Learning in Medical Imaging,2026,4.7691,Linear Regression
+Radiomics and Machine Learning in Medical Imaging,2027,5.1109,Linear Regression
+Radiomics and Machine Learning in Medical Imaging,2028,5.4527,Linear Regression
+Recommender Systems and Techniques,2026,1.2192,Linear Regression
+Recommender Systems and Techniques,2027,1.3291,Linear Regression
+Recommender Systems and Techniques,2028,1.439,Linear Regression
+Reinforcement Learning in Robotics,2026,4.2699,Linear Regression
+Reinforcement Learning in Robotics,2027,4.4918,Linear Regression
+Reinforcement Learning in Robotics,2028,4.7138,Linear Regression
+Research Data Management Practices,2026,0.1839,Linear Regression
+Research Data Management Practices,2027,0.1779,Linear Regression
+Research Data Management Practices,2028,0.1719,Linear Regression
+Robot Manipulation and Learning,2026,0.4998,Linear Regression
+Robot Manipulation and Learning,2027,0.5198,Linear Regression
+Robot Manipulation and Learning,2028,0.5398,Linear Regression
+Robotic Path Planning Algorithms,2026,1.1913,Linear Regression
+Robotic Path Planning Algorithms,2027,1.2833,Linear Regression
+Robotic Path Planning Algorithms,2028,1.3752,Linear Regression
+Robotics and Sensor-Based Localization,2026,0.0481,Linear Regression
+Robotics and Sensor-Based Localization,2027,0.0061,Linear Regression
+Robotics and Sensor-Based Localization,2028,0.0,Linear Regression
+Rough Sets and Fuzzy Logic,2026,0.048,Linear Regression
+Rough Sets and Fuzzy Logic,2027,0.026,Linear Regression
+Rough Sets and Fuzzy Logic,2028,0.004,Linear Regression
+Scheduling and Optimization Algorithms,2026,0.12,Linear Regression
+Scheduling and Optimization Algorithms,2027,0.08,Linear Regression
+Scheduling and Optimization Algorithms,2028,0.0401,Linear Regression
+Security and Verification in Computing,2026,1.0914,Linear Regression
+Security and Verification in Computing,2027,1.1933,Linear Regression
+Security and Verification in Computing,2028,1.2953,Linear Regression
+Seismic Waves and Analysis,2026,0.3757,Linear Regression
+Seismic Waves and Analysis,2027,0.3617,Linear Regression
+Seismic Waves and Analysis,2028,0.3477,Linear Regression
+Seismology and Earthquake Studies,2026,0.7396,Linear Regression
+Seismology and Earthquake Studies,2027,0.7097,Linear Regression
+Seismology and Earthquake Studies,2028,0.6798,Linear Regression
+Semantic Web and Ontologies,2026,0.1181,Linear Regression
+Semantic Web and Ontologies,2027,0.0,Linear Regression
+Semantic Web and Ontologies,2028,0.0,Linear Regression
+Sentiment Analysis and Opinion Mining,2026,12.6771,Linear Regression
+Sentiment Analysis and Opinion Mining,2027,13.3507,Linear Regression
+Sentiment Analysis and Opinion Mining,2028,14.0244,Linear Regression
+Simulation Techniques and Applications,2026,0.4199,Linear Regression
+Simulation Techniques and Applications,2027,0.3499,Linear Regression
+Simulation Techniques and Applications,2028,0.28,Linear Regression
+Smart Agriculture and AI,2026,0.5837,Linear Regression
+Smart Agriculture and AI,2027,0.6076,Linear Regression
+Smart Agriculture and AI,2028,0.6316,Linear Regression
+Smart Grid Security and Resilience,2026,0.2079,Linear Regression
+Smart Grid Security and Resilience,2027,0.2159,Linear Regression
+Smart Grid Security and Resilience,2028,0.2239,Linear Regression
+Social Robot Interaction and HRI,2026,0.7355,Linear Regression
+Social Robot Interaction and HRI,2027,0.7715,Linear Regression
+Social Robot Interaction and HRI,2028,0.8075,Linear Regression
+Spam and Phishing Detection,2026,0.6996,Linear Regression
+Spam and Phishing Detection,2027,0.7296,Linear Regression
+Spam and Phishing Detection,2028,0.7596,Linear Regression
+Speech Recognition and Synthesis,2026,4.4352,Linear Regression
+Speech Recognition and Synthesis,2027,4.3416,Linear Regression
+Speech Recognition and Synthesis,2028,4.2479,Linear Regression
+Speech and Audio Processing,2026,2.3636,Linear Regression
+Speech and Audio Processing,2027,2.2679,Linear Regression
+Speech and Audio Processing,2028,2.1721,Linear Regression
+Speech and dialogue systems,2026,1.9199,Linear Regression
+Speech and dialogue systems,2027,1.7202,Linear Regression
+Speech and dialogue systems,2028,1.5205,Linear Regression
+Stability and Control of Uncertain Systems,2026,0.2439,Linear Regression
+Stability and Control of Uncertain Systems,2027,0.218,Linear Regression
+Stability and Control of Uncertain Systems,2028,0.192,Linear Regression
+Statistical Methods and Applications,2026,0.1122,Linear Regression
+Statistical Methods and Applications,2027,0.0443,Linear Regression
+Statistical Methods and Applications,2028,0.0,Linear Regression
+Statistical Methods and Bayesian Inference,2026,0.0,Linear Regression
+Statistical Methods and Bayesian Inference,2027,0.0,Linear Regression
+Statistical Methods and Bayesian Inference,2028,0.0,Linear Regression
+Statistical Methods and Inference,2026,0.5519,Linear Regression
+Statistical Methods and Inference,2027,0.5239,Linear Regression
+Statistical Methods and Inference,2028,0.496,Linear Regression
+Stochastic Gradient Optimization Techniques,2026,2.1632,Linear Regression
+Stochastic Gradient Optimization Techniques,2027,2.2073,Linear Regression
+Stochastic Gradient Optimization Techniques,2028,2.2514,Linear Regression
+Stock Market Forecasting Methods,2026,1.3591,Linear Regression
+Stock Market Forecasting Methods,2027,1.479,Linear Regression
+Stock Market Forecasting Methods,2028,1.5989,Linear Regression
+"Syntax, Semantics, Linguistic Variation",2026,0.1204,Linear Regression
+"Syntax, Semantics, Linguistic Variation",2027,0.0,Linear Regression
+"Syntax, Semantics, Linguistic Variation",2028,0.0,Linear Regression
+Target Tracking and Data Fusion in Sensor Networks,2026,0.1972,Linear Regression
+Target Tracking and Data Fusion in Sensor Networks,2027,0.0,Linear Regression
+Target Tracking and Data Fusion in Sensor Networks,2028,0.0,Linear Regression
+Text and Document Classification Technologies,2026,5.4815,Linear Regression
+Text and Document Classification Technologies,2027,5.4957,Linear Regression
+Text and Document Classification Technologies,2028,5.5098,Linear Regression
+Time Series Analysis and Forecasting,2026,0.6876,Linear Regression
+Time Series Analysis and Forecasting,2027,0.7255,Linear Regression
+Time Series Analysis and Forecasting,2028,0.7635,Linear Regression
+Topic Modeling,2026,13.642,Linear Regression
+Topic Modeling,2027,14.1,Linear Regression
+Topic Modeling,2028,14.558,Linear Regression
+Topology Optimization in Engineering,2026,0.1281,Linear Regression
+Topology Optimization in Engineering,2027,0.0962,Linear Regression
+Topology Optimization in Engineering,2028,0.0642,Linear Regression
+Translation Studies and Practices,2026,0.212,Linear Regression
+Translation Studies and Practices,2027,0.1341,Linear Regression
+Translation Studies and Practices,2028,0.0561,Linear Regression
+Vehicle Routing Optimization Methods,2026,0.0802,Linear Regression
+Vehicle Routing Optimization Methods,2027,0.0,Linear Regression
+Vehicle Routing Optimization Methods,2028,0.0,Linear Regression
+Video Surveillance and Tracking Methods,2026,0.4199,Linear Regression
+Video Surveillance and Tracking Methods,2027,0.3999,Linear Regression
+Video Surveillance and Tracking Methods,2028,0.38,Linear Regression
+Wireless Signal Modulation Classification,2026,1.8434,Linear Regression
+Wireless Signal Modulation Classification,2027,1.9874,Linear Regression
+Wireless Signal Modulation Classification,2028,2.1313,Linear Regression
+earthquake and tectonic studies,2026,0.18,Linear Regression
+earthquake and tectonic studies,2027,0.12,Linear Regression
+earthquake and tectonic studies,2028,0.0601,Linear Regression
+linguistics and terminology studies,2026,0.18,Linear Regression
+linguistics and terminology studies,2027,0.16,Linear Regression
+linguistics and terminology studies,2028,0.14,Linear Regression

@@ -1,0 +1,8 @@
+1. Extract this ZIP.
+2. Open the extracted Research_Intelligence_Member3 folder in VS Code.
+3. Open Terminal in that folder.
+4. Run: pip install -r requirements.txt
+5. Run: streamlit run dashboard/app.py
+6. Open the local URL printed in the terminal (usually http://localhost:8501).
+
+See README_Member3.md for details. Keep the data/, models/, and outputs/ folders in place.

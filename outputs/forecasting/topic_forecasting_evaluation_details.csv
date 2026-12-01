@@ -1,0 +1,733 @@
+topic,model,MAE,RMSE
+AI and HR Technologies,Persistence,0.21978021978021978,0.21978021978021978
+AI and HR Technologies,Moving Average,0.439237707960175,0.439237707960175
+AI and HR Technologies,Linear Regression,0.3769155465190823,0.37778834453297205
+AI and HR Technologies,Holt Damped,0.07001984780505449,0.07444679372437221
+AI in Service Interactions,Persistence,0.8791208791208793,0.9061770605753101
+AI in Service Interactions,Moving Average,0.8787981475206144,0.9058639683155
+AI in Service Interactions,Linear Regression,0.6664125155314535,0.6915977510519609
+AI in Service Interactions,Holt Damped,0.7783145745706599,0.8055091838140377
+AI in cancer detection,Persistence,0.9890109890109886,0.9950972679271882
+AI in cancer detection,Moving Average,0.9890109890109886,1.2071214780536523
+AI in cancer detection,Linear Regression,1.2475996837229775,1.25636007087181
+AI in cancer detection,Holt Damped,1.2402002029027361,1.245379696330119
+AI-based Problem Solving and Planning,Persistence,0.659340659340659,0.6950060791578851
+AI-based Problem Solving and Planning,Moving Average,0.2922334640396316,0.3656552235525213
+AI-based Problem Solving and Planning,Linear Regression,0.7080959911356264,0.7193022499292523
+AI-based Problem Solving and Planning,Holt Damped,0.45449406656810865,0.49299104979802516
+Access Control and Trust,Persistence,0.43956043956043966,0.43956043956043966
+Access Control and Trust,Moving Average,0.366139000500234,0.366139000500234
+Access Control and Trust,Linear Regression,0.6562007498130834,0.656208261977167
+Access Control and Trust,Holt Damped,0.511233218053962,0.5114388668582034
+Adaptive Control of Nonlinear Systems,Persistence,0.2197802197802197,0.2197802197802197
+Adaptive Control of Nonlinear Systems,Moving Average,0.29336302464055763,0.29336302464055763
+Adaptive Control of Nonlinear Systems,Linear Regression,0.2935122880056801,0.2935122893641274
+Adaptive Control of Nonlinear Systems,Holt Damped,0.2962903217133699,0.2962903440703218
+Adaptive Dynamic Programming Control,Persistence,0.2197802197802198,0.2197802197802198
+Adaptive Dynamic Programming Control,Moving Average,0.2197802197802198,0.23161771529603634
+Adaptive Dynamic Programming Control,Linear Regression,0.1922875215826715,0.19526347675593794
+Adaptive Dynamic Programming Control,Holt Damped,0.21243937723830866,0.22413487693869327
+Advanced Algebra and Logic,Persistence,0.3296703296703297,0.34750303957894285
+Advanced Algebra and Logic,Moving Average,0.2560875248099918,0.2786694396861066
+Advanced Algebra and Logic,Linear Regression,0.750693872940583,0.7616001488884873
+Advanced Algebra and Logic,Holt Damped,0.7091782828597087,0.7292560064228694
+Advanced Bandit Algorithms Research,Persistence,0.1098901098901099,0.1554080837772632
+Advanced Bandit Algorithms Research,Moving Average,0.18379564635071247,0.21414171912342675
+Advanced Bandit Algorithms Research,Linear Regression,0.1596741486609328,0.1938661547198951
+Advanced Bandit Algorithms Research,Holt Damped,0.1711912035746971,0.2036710013218917
+Advanced Clustering Algorithms Research,Persistence,0.4395604395604398,0.49144351153841553
+Advanced Clustering Algorithms Research,Moving Average,0.5883397072824383,0.6280501223404283
+Advanced Clustering Algorithms Research,Linear Regression,0.2722926852882992,0.2723209757580286
+Advanced Clustering Algorithms Research,Holt Damped,0.2424502077098265,0.24266402207838914
+Advanced Computational Techniques and Applications,Persistence,0.6593406593406594,0.6950060791578857
+Advanced Computational Techniques and Applications,Moving Average,0.21978021978021983,0.2644117863055511
+Advanced Computational Techniques and Applications,Linear Regression,0.3627503186974665,0.46856549582524604
+Advanced Computational Techniques and Applications,Holt Damped,0.25082039458567157,0.2510706768568723
+Advanced Control Systems Design,Persistence,0.4395604395604395,0.4395604395604395
+Advanced Control Systems Design,Moving Average,0.29271756144002836,0.29271756144002836
+Advanced Control Systems Design,Linear Regression,0.4395604395604395,0.4395604395604395
+Advanced Control Systems Design,Holt Damped,0.3855833867660534,0.3858862580526722
+Advanced Database Systems and Queries,Persistence,0.5494505494505495,0.5603318146805258
+Advanced Database Systems and Queries,Moving Average,0.5500960126510788,0.5609647577043287
+Advanced Database Systems and Queries,Linear Regression,0.17615766514443687,0.190109534966659
+Advanced Database Systems and Queries,Holt Damped,0.6444100061810947,0.6595690878079292
+Advanced Graph Neural Networks,Persistence,0.8791208791208793,0.9061770605753102
+Advanced Graph Neural Networks,Moving Average,0.5149182682222333,0.559860846957193
+Advanced Graph Neural Networks,Linear Regression,1.4949626976058366,1.4958987701932212
+Advanced Graph Neural Networks,Holt Damped,1.377118611923644,1.3787787523405293
+Advanced Graph Theory Research,Persistence,0.2197802197802197,0.2197802197802197
+Advanced Graph Theory Research,Moving Average,0.1466815123202788,0.1466815123202788
+Advanced Graph Theory Research,Linear Regression,0.08026065955579753,0.08371319339378383
+Advanced Graph Theory Research,Holt Damped,0.08342784586279714,0.08657077987496059
+Advanced Memory and Neural Computing,Persistence,0.8791208791208791,0.8791208791208791
+Advanced Memory and Neural Computing,Moving Average,0.4389149763599103,0.4389149763599103
+Advanced Memory and Neural Computing,Linear Regression,0.6100689569852693,0.6108598767970351
+Advanced Memory and Neural Computing,Holt Damped,0.488335181589015,0.4884040426927169
+Advanced Multi-Objective Optimization Algorithms,Persistence,0.2197802197802199,0.3108161675545265
+Advanced Multi-Objective Optimization Algorithms,Moving Average,0.29384712204095487,0.36694614882621884
+Advanced Multi-Objective Optimization Algorithms,Linear Regression,0.3293623899350737,0.38700735814720616
+Advanced Multi-Objective Optimization Algorithms,Holt Damped,0.2829279777809187,0.3540678456620637
+Advanced Neural Network Applications,Persistence,0.6593406593406594,0.6593406593406594
+Advanced Neural Network Applications,Moving Average,0.6593406593406594,0.6940426353606629
+Advanced Neural Network Applications,Linear Regression,1.4828064739956932,1.7654671539694509
+Advanced Neural Network Applications,Holt Damped,1.2198398943618953,1.5156041363882453
+Advanced Optimization Algorithms Research,Persistence,0.43956043956043966,0.43956043956043966
+Advanced Optimization Algorithms Research,Moving Average,0.2935243904406901,0.2935243904406901
+Advanced Optimization Algorithms Research,Linear Regression,0.06903497872660347,0.07498127576001108
+Advanced Optimization Algorithms Research,Holt Damped,0.08785072290479162,0.09133651123504552
+Advanced Sensor and Control Systems,Persistence,0.21978021978021975,0.21978021978021975
+Advanced Sensor and Control Systems,Moving Average,0.21978021978021972,0.23166869305262847
+Advanced Sensor and Control Systems,Linear Regression,0.2380871698052339,0.24430088719701645
+Advanced Sensor and Control Systems,Holt Damped,0.23748959432710087,0.24300333118512094
+Advanced Statistical Methods and Models,Persistence,0.10989010989010985,0.15540808377726312
+Advanced Statistical Methods and Models,Moving Average,0.2567329880105211,0.27926271391732693
+Advanced Statistical Methods and Models,Linear Regression,0.4268959136800522,0.4436909256303286
+Advanced Statistical Methods and Models,Holt Damped,0.4472780241384775,0.4618677878050414
+Advanced Text Analysis Techniques,Persistence,0.7692307692307689,0.7770404188863156
+Advanced Text Analysis Techniques,Moving Average,0.40470542673185883,0.4193594146765711
+Advanced Text Analysis Techniques,Linear Regression,0.204930532023049,0.224445699403859
+Advanced Text Analysis Techniques,Holt Damped,1.1638834231985293,1.190985138761777
+Adversarial Robustness in Machine Learning,Persistence,0.5494505494505493,0.6407639444884943
+Adversarial Robustness in Machine Learning,Moving Average,0.40099401332881524,0.5191134028230187
+Adversarial Robustness in Machine Learning,Linear Regression,0.5587774926981632,0.7070535800723936
+Adversarial Robustness in Machine Learning,Holt Damped,0.5524076637197619,0.6847435125057867
+Anomaly Detection Techniques and Applications,Persistence,0.43956043956043955,0.4914435115384151
+Anomaly Detection Techniques and Applications,Moving Average,0.43956043956043955,0.46369582275399596
+Anomaly Detection Techniques and Applications,Linear Regression,0.8169923566399511,0.8967987152622531
+Anomaly Detection Techniques and Applications,Holt Damped,0.6483514677876405,0.7710165438980409
+Antenna Design and Optimization,Persistence,0.43956043956043966,0.43956043956043966
+Antenna Design and Optimization,Moving Average,0.6604702199415857,0.6604702199415857
+Antenna Design and Optimization,Linear Regression,0.561944296525801,0.5620535549283946
+Antenna Design and Optimization,Holt Damped,0.5437227588157998,0.5437939302204051
+Artificial Immune Systems Applications,Persistence,0.989010989010989,0.9950972679271887
+Artificial Immune Systems Applications,Moving Average,0.47699730519113775,0.48949184407022334
+Artificial Immune Systems Applications,Linear Regression,0.02938471220409905,0.030054448503065052
+Artificial Immune Systems Applications,Holt Damped,0.25979423666897555,0.27376483617093855
+Artificial Intelligence Applications,Persistence,4.175824175824175,4.227556936631064
+Artificial Intelligence Applications,Moving Average,4.979748592083394,5.02320874993428
+Artificial Intelligence Applications,Linear Regression,4.004340740023611,4.032962604084329
+Artificial Intelligence Applications,Holt Damped,4.041253074930204,4.070620337500533
+Artificial Intelligence in Education,Persistence,1.5384615384615383,1.5384615384615383
+Artificial Intelligence in Education,Moving Average,1.9778606122218458,1.9778606122218458
+Artificial Intelligence in Education,Linear Regression,1.8620577904718822,1.8622103678138804
+Artificial Intelligence in Education,Holt Damped,1.866642896067847,1.8667849739679085
+Artificial Intelligence in Games,Persistence,0.32967032967032983,0.4662242513317898
+Artificial Intelligence in Games,Moving Average,0.7687466718303724,0.8364532095193479
+Artificial Intelligence in Games,Linear Regression,0.7193606686998781,0.7788780247412997
+Artificial Intelligence in Games,Holt Damped,0.6461686429917406,0.720917434153561
+Artificial Intelligence in Healthcare,Persistence,1.7582417582417587,1.7582417582417587
+Artificial Intelligence in Healthcare,Moving Average,1.8347291475044787,1.8347291475044787
+Artificial Intelligence in Healthcare,Linear Regression,2.1618149349427163,2.164714881180273
+Artificial Intelligence in Healthcare,Holt Damped,1.720274528484412,1.7205267557394635
+Artificial Intelligence in Healthcare and Education,Persistence,1.8681318681318682,1.896997417761766
+Artificial Intelligence in Healthcare and Education,Moving Average,1.7203207952106632,1.751623865074689
+Artificial Intelligence in Healthcare and Education,Linear Regression,1.4750111611344954,1.537584381761692
+Artificial Intelligence in Healthcare and Education,Holt Damped,1.4887315137557506,1.5499235995605214
+Artificial Intelligence in Law,Persistence,0.6593406593406593,0.9324485026635791
+Artificial Intelligence in Law,Moving Average,0.6593406593406594,0.8820609036533874
+Artificial Intelligence in Law,Linear Regression,0.6483355117716366,0.8584018516098475
+Artificial Intelligence in Law,Holt Damped,0.6555890033373494,0.8772985811068676
+Authorship Attribution and Profiling,Persistence,0.3296703296703297,0.3475030395789428
+Authorship Attribution and Profiling,Moving Average,0.4769973051911377,0.5798352830110903
+Authorship Attribution and Profiling,Linear Regression,0.4502415108141927,0.5527207243702995
+Authorship Attribution and Profiling,Holt Damped,0.4535609818279725,0.555686613950692
+Autonomous Vehicle Technology and Safety,Persistence,0.5494505494505496,0.6407639444884947
+Autonomous Vehicle Technology and Safety,Moving Average,0.4024463055300061,0.5202360570930228
+Autonomous Vehicle Technology and Safety,Linear Regression,0.5244697788750653,0.6194957751420597
+Autonomous Vehicle Technology and Safety,Holt Damped,0.5601076648170757,0.6492604106929039
+Bayesian Methods and Mixture Models,Persistence,0.6593406593406594,0.6950060791578857
+Bayesian Methods and Mixture Models,Moving Average,0.44133546336189533,0.493031780139476
+Bayesian Methods and Mixture Models,Linear Regression,0.1831649750151496,0.20912064179995232
+Bayesian Methods and Mixture Models,Holt Damped,0.16694423888565346,0.1968653549970071
+Bayesian Modeling and Causal Inference,Persistence,0.2197802197802198,0.3108161675545264
+Bayesian Modeling and Causal Inference,Moving Average,0.22058704878088145,0.3113872044521109
+Bayesian Modeling and Causal Inference,Linear Regression,0.15942134224072016,0.15947326421202712
+Bayesian Modeling and Causal Inference,Holt Damped,0.1613675747452656,0.16149713937681875
+Big Data Technologies and Applications,Persistence,0.2197802197802198,0.2197802197802198
+Big Data Technologies and Applications,Moving Average,0.0732600732600733,0.0732600732600733
+Big Data Technologies and Applications,Linear Regression,0.10652159881234821,0.1065841456001568
+Big Data Technologies and Applications,Holt Damped,0.10735785883738577,0.10741539816351085
+Biomedical Text Mining and Ontologies,Persistence,1.5384615384615385,1.5384615384615385
+Biomedical Text Mining and Ontologies,Moving Average,1.0261251230414228,1.0261251230414228
+Biomedical Text Mining and Ontologies,Linear Regression,0.3837372857196748,0.3996552357930704
+Biomedical Text Mining and Ontologies,Holt Damped,0.6740522465222889,0.6759782502221053
+Biometric Identification and Security,Persistence,0.10989010989010992,0.15540808377726323
+Biometric Identification and Security,Moving Average,0.10989010989010992,0.11568217310568316
+Biometric Identification and Security,Linear Regression,0.08421277694404991,0.09825659292288774
+Biometric Identification and Security,Holt Damped,0.08499927395590098,0.0969367952682671
+Cell Image Analysis Techniques,Persistence,0.3296703296703297,0.46622425133178963
+Cell Image Analysis Techniques,Moving Average,0.3296703296703297,0.3476564279571884
+Cell Image Analysis Techniques,Linear Regression,0.37001177970341226,0.4527608625009449
+Cell Image Analysis Techniques,Holt Damped,0.368804366806009,0.448337288457447
+Cloud Data Security Solutions,Persistence,0.5494505494505496,0.6407639444884947
+Cloud Data Security Solutions,Moving Average,0.3296703296703297,0.41784489155397636
+Cloud Data Security Solutions,Linear Regression,0.351616078488321,0.38703287307164147
+Cloud Data Security Solutions,Holt Damped,0.3440218640181567,0.39625608245054
+Cognitive Computing and Networks,Persistence,0.4395604395604396,0.49144351153841537
+Cognitive Computing and Networks,Moving Average,0.2199415855803521,0.3109302913423539
+Cognitive Computing and Networks,Linear Regression,0.24174210517822642,0.24610089622904904
+Cognitive Computing and Networks,Holt Damped,0.22820231973399363,0.23023846068018128
+Cognitive Radio Networks and Spectrum Sensing,Persistence,0.43956043956043966,0.6216323351090529
+Cognitive Radio Networks and Spectrum Sensing,Moving Average,0.43956043956043966,0.4395618909024281
+Cognitive Radio Networks and Spectrum Sensing,Linear Regression,0.40101014990882955,0.40520910255257464
+Cognitive Radio Networks and Spectrum Sensing,Holt Damped,0.40212004832782633,0.40559025416128547
+Cognitive Science and Mapping,Persistence,0.10989010989010985,0.15540808377726312
+Cognitive Science and Mapping,Moving Average,0.18331154895031548,0.2137263676531848
+Cognitive Science and Mapping,Linear Regression,0.14649997579513074,0.15430588085051464
+Cognitive Science and Mapping,Holt Damped,0.14544504772053454,0.15180220267963482
+Complex Network Analysis Techniques,Persistence,0.5494505494505495,0.5603318146805258
+Complex Network Analysis Techniques,Moving Average,0.5500960126510788,0.5609647577043287
+Complex Network Analysis Techniques,Linear Regression,0.8096394550139042,0.8191732907811254
+Complex Network Analysis Techniques,Holt Damped,0.7970951839093281,0.8054137528914063
+Complex Systems and Dynamics,Persistence,0.10989010989010985,0.15540808377726312
+Complex Systems and Dynamics,Moving Average,0.10989010989010985,0.11578341938188011
+Complex Systems and Dynamics,Linear Regression,0.10989010989010985,0.15540808377726312
+Complex Systems and Dynamics,Holt Damped,0.101493283387362,0.12529248208169297
+Complexity and Algorithms in Graphs,Persistence,0.10989010989010985,0.15540808377726312
+Complexity and Algorithms in Graphs,Moving Average,0.25657162221038876,0.27911437364516156
+Complexity and Algorithms in Graphs,Linear Regression,0.2580145014065668,0.2763275240009972
+Complexity and Algorithms in Graphs,Holt Damped,0.26108492387851,0.2793588569372435
+Computational and Text Analysis Methods,Persistence,1.3186813186813189,1.3900121583157714
+Computational and Text Analysis Methods,Moving Average,0.5843055622791304,0.7311814891919091
+Computational and Text Analysis Methods,Linear Regression,0.42382189518753677,0.5849222102045212
+Computational and Text Analysis Methods,Holt Damped,0.41502694881302593,0.57955239785241
+Computer Science and Engineering,Persistence,0.10989010989010989,0.15540808377726317
+Computer Science and Engineering,Moving Average,0.10989010989010989,0.15518004587243314
+Computer Science and Engineering,Linear Regression,0.10984573429507344,0.11606867363426772
+Computer Science and Engineering,Holt Damped,0.14980696562655765,0.193928775390849
+Constraint Satisfaction and Optimization,Persistence,0.5494505494505495,0.6407639444884945
+Constraint Satisfaction and Optimization,Moving Average,0.32967032967032966,0.3772861469918673
+Constraint Satisfaction and Optimization,Linear Regression,0.26010956737828766,0.26908764204279184
+Constraint Satisfaction and Optimization,Holt Damped,0.2808713743787393,0.28204145738068614
+Context-Aware Activity Recognition Systems,Persistence,0.32967032967032966,0.4662242513317896
+Context-Aware Activity Recognition Systems,Moving Average,0.32967032967032966,0.4178448915539763
+Context-Aware Activity Recognition Systems,Linear Regression,0.3498491229768715,0.43517584656906944
+Context-Aware Activity Recognition Systems,Holt Damped,0.3771766229295801,0.5198438597236309
+Control Systems and Identification,Persistence,0.3296703296703298,0.3475030395789429
+Control Systems and Identification,Moving Average,0.3296703296703298,0.41734964374069355
+Control Systems and Identification,Linear Regression,0.7182163162339172,0.7590072523014906
+Control Systems and Identification,Holt Damped,0.4419926898790847,0.5351030368993331
+Cryptography and Data Security,Persistence,0.5494505494505496,0.6407639444884947
+Cryptography and Data Security,Moving Average,0.3296703296703297,0.33166360467116196
+Cryptography and Data Security,Linear Regression,0.3681722095818939,0.45369131823303055
+Cryptography and Data Security,Holt Damped,0.3671035940451292,0.45003825787982976
+Cybernetics and Technology in Society,Persistence,0.4395604395604395,0.4914435115384152
+Cybernetics and Technology in Society,Moving Average,0.4395604395604395,0.49129926637928323
+Cybernetics and Technology in Society,Linear Regression,0.39006551451484633,0.398354425955686
+Cybernetics and Technology in Society,Holt Damped,0.4252509253835565,0.43263409018690574
+Data Management and Algorithms,Persistence,0.43956043956043955,0.4914435115384153
+Data Management and Algorithms,Moving Average,0.29320165884042537,0.3664294717314901
+Data Management and Algorithms,Linear Regression,0.2673710283842333,0.270118823123242
+Data Management and Algorithms,Holt Damped,0.23399517763890837,0.29549207327672716
+Data Mining Algorithms and Applications,Persistence,0.0,0.0
+Data Mining Algorithms and Applications,Moving Average,0.36678446370076334,0.36678446370076334
+Data Mining Algorithms and Applications,Linear Regression,0.2992918730804164,0.2995644421061823
+Data Mining Algorithms and Applications,Holt Damped,0.30185341696812806,0.3021053242401529
+Data Mining and Machine Learning Applications,Persistence,0.2197802197802199,0.3108161675545265
+Data Mining and Machine Learning Applications,Moving Average,0.36985041390327744,0.43022398081820984
+Data Mining and Machine Learning Applications,Linear Regression,0.4117248390376753,0.4167411204262501
+Data Mining and Machine Learning Applications,Holt Damped,0.39323455659883644,0.39919104803113437
+Data Quality and Management,Persistence,0.43956043956043955,0.4914435115384153
+Data Quality and Management,Moving Average,0.44004453696083656,0.49187654906055317
+Data Quality and Management,Linear Regression,0.16670297397169595,0.1730528235397969
+Data Quality and Management,Holt Damped,0.20384968227334602,0.23157837740790657
+Data Stream Mining Techniques,Persistence,0.3296703296703297,0.46622425133178963
+Data Stream Mining Techniques,Moving Average,0.3296703296703297,0.3317348841240943
+Data Stream Mining Techniques,Linear Regression,0.32597101870229606,0.3259997936004781
+Data Stream Mining Techniques,Holt Damped,0.3298768446780196,0.33252759492157535
+Decision Support System Applications,Persistence,0.43956043956043933,0.49144351153841515
+Decision Support System Applications,Moving Average,0.5875328782817768,0.6272943711438123
+Decision Support System Applications,Linear Regression,0.10086976166270833,0.10152624376040696
+Decision Support System Applications,Holt Damped,0.2412435859593045,0.2861507249281744
+Digital Games and Media,Persistence,0.2197802197802198,0.2197802197802198
+Digital Games and Media,Moving Average,0.1466815123202789,0.1466815123202789
+Digital Games and Media,Linear Regression,0.1095646888598438,0.10970318236508839
+Digital Games and Media,Holt Damped,0.045636662818533374,0.045636829589851324
+Digital Humanities and Scholarship,Persistence,0.2197802197802198,0.2197802197802198
+Digital Humanities and Scholarship,Moving Average,0.2197802197802198,0.2197804567342773
+Digital Humanities and Scholarship,Linear Regression,0.23437979054719174,0.2490077443790386
+Digital Humanities and Scholarship,Holt Damped,0.23379976642256214,0.2497633112061575
+Digital Imaging for Blood Diseases,Persistence,0.21978021978021983,0.21978021978021983
+Digital Imaging for Blood Diseases,Moving Average,0.3667844637007634,0.3667844637007634
+Digital Imaging for Blood Diseases,Linear Regression,0.5691331429216844,0.5712812634571375
+Digital Imaging for Blood Diseases,Holt Damped,0.4865484076324911,0.4875709456282634
+Digital Marketing and Social Media,Persistence,0.2197802197802198,0.2197802197802198
+Digital Marketing and Social Media,Moving Average,0.07326007326007339,0.07326007326007339
+Digital Marketing and Social Media,Linear Regression,0.09484543845777588,0.09735492594873116
+Digital Marketing and Social Media,Holt Damped,0.09113539343489482,0.09358339602897708
+Digital Media Forensic Detection,Persistence,0.10989010989010994,0.15540808377726326
+Digital Media Forensic Detection,Moving Average,0.10989010989010994,0.15529402284448757
+Digital Media Forensic Detection,Linear Regression,0.1517873951794293,0.15801827201918536
+Digital Media Forensic Detection,Holt Damped,0.1438081468237875,0.1509090253302075
+Digital Radiography and Breast Imaging,Persistence,0.5494505494505496,0.6407639444884947
+Digital Radiography and Breast Imaging,Moving Average,0.6227106227106227,0.7045928227718442
+Digital Radiography and Breast Imaging,Linear Regression,0.5536258895289731,0.6452889000401324
+Digital Radiography and Breast Imaging,Holt Damped,0.5346423096426692,0.6288795768073531
+Digital Transformation in Industry,Persistence,0.2197802197802197,0.2197802197802197
+Digital Transformation in Industry,Moving Average,0.14652014652014644,0.14652014652014644
+Digital Transformation in Industry,Linear Regression,0.15242882423499607,0.15352423547076105
+Digital Transformation in Industry,Holt Damped,0.2197802197802197,0.2197802197802197
+"Digitalization, Law, and Regulation",Persistence,2.417582417582418,2.7538382606904768
+"Digitalization, Law, and Regulation",Moving Average,2.4893901986413,2.817087854741217
+"Digitalization, Law, and Regulation",Linear Regression,1.5991915573414006,1.991375235849028
+"Digitalization, Law, and Regulation",Holt Damped,2.08125063712447,2.444685552189247
+Distributed Control Multi-Agent Systems,Persistence,0.21978021978021983,0.21978021978021983
+Distributed Control Multi-Agent Systems,Moving Average,0.5134659760210423,0.5134659760210423
+Distributed Control Multi-Agent Systems,Linear Regression,0.23588856077841874,0.23747689169697858
+Distributed Control Multi-Agent Systems,Holt Damped,0.2859641415246706,0.28645605109885186
+Distributed Sensor Networks and Detection Algorithms,Persistence,0.0,0.0
+Distributed Sensor Networks and Detection Algorithms,Moving Average,0.0730987074599409,0.0730987074599409
+Distributed Sensor Networks and Detection Algorithms,Linear Regression,0.038590631101638434,0.041269960356668356
+Distributed Sensor Networks and Detection Algorithms,Holt Damped,0.03608034982210023,0.038759467673028215
+Diverse Interdisciplinary Research Studies,Persistence,0.32967032967032966,0.34750303957894274
+Diverse Interdisciplinary Research Studies,Moving Average,0.1098901098901099,0.15540808377726317
+Diverse Interdisciplinary Research Studies,Linear Regression,0.1272786195693666,0.16346780977153824
+Diverse Interdisciplinary Research Studies,Holt Damped,0.13900704454469753,0.17562041317171137
+Domain Adaptation and Few-Shot Learning,Persistence,0.6593406593406592,0.6593406593406592
+Domain Adaptation and Few-Shot Learning,Moving Average,0.6593406593406592,0.6746291124123589
+Domain Adaptation and Few-Shot Learning,Linear Regression,0.949056816898223,1.303435004566688
+Domain Adaptation and Few-Shot Learning,Holt Damped,0.6557777031648597,0.6558962611379544
+E-Government and Public Services,Persistence,0.3296703296703297,0.34750303957894285
+E-Government and Public Services,Moving Average,0.4027690371302706,0.41749099813349955
+E-Government and Public Services,Linear Regression,0.36235228305712847,0.37759759944958465
+E-Government and Public Services,Holt Damped,0.35797151178855235,0.3739718158210891
+EEG and Brain-Computer Interfaces,Persistence,0.32967032967032966,0.4662242513317896
+EEG and Brain-Computer Interfaces,Moving Average,0.33031579287085894,0.4666808859218985
+EEG and Brain-Computer Interfaces,Linear Regression,0.4991124880992703,0.6105813320072562
+EEG and Brain-Computer Interfaces,Holt Damped,0.4554105574029959,0.5665839471328453
+Earthquake Detection and Analysis,Persistence,0.43956043956043955,0.4914435115384153
+Earthquake Detection and Analysis,Moving Average,0.21978021978021975,0.2642324943363435
+Earthquake Detection and Analysis,Linear Regression,0.23908898248105284,0.3162080220374771
+Earthquake Detection and Analysis,Holt Damped,0.23694883879200346,0.3148594867458737
+Edcuational Technology Systems,Persistence,0.21978021978021967,0.31081616755452623
+Edcuational Technology Systems,Moving Average,0.73453712220232,0.7667125464604762
+Edcuational Technology Systems,Linear Regression,0.31721826876008197,0.33459349222804147
+Edcuational Technology Systems,Holt Damped,0.33485056784238765,0.35241907806801753
+Educational Technology and Assessment,Persistence,0.2197802197802198,0.2197802197802198
+Educational Technology and Assessment,Moving Average,0.2932016588404255,0.2932016588404255
+Educational Technology and Assessment,Linear Regression,0.19706260455159283,0.1973674164746665
+Educational Technology and Assessment,Holt Damped,0.19910617695925212,0.19938812132619405
+Educational Technology and E-Learning,Persistence,0.32967032967032966,0.34750303957894274
+Educational Technology and E-Learning,Moving Average,0.25657162221038876,0.27911437364516156
+Educational Technology and E-Learning,Linear Regression,0.30431438360953644,0.3274490912306248
+Educational Technology and E-Learning,Holt Damped,0.26443425318638053,0.28753306182313965
+Educational Technology and Pedagogy,Persistence,0.1098901098901099,0.1554080837772632
+Educational Technology and Pedagogy,Moving Average,0.1098901098901099,0.11598834077824123
+Educational Technology and Pedagogy,Linear Regression,0.13252704221867506,0.15901214024570964
+Educational Technology and Pedagogy,Holt Damped,0.09949606667125742,0.12516055700079726
+Emotion and Mood Recognition,Persistence,1.86813186813187,2.3517510504431547
+Emotion and Mood Recognition,Moving Average,1.4285714285714284,1.428928674359651
+Emotion and Mood Recognition,Linear Regression,1.862336146476959,2.526596093539829
+Emotion and Mood Recognition,Holt Damped,1.687758944654162,2.373039577507184
+"Epistemology, Ethics, and Metaphysics",Persistence,0.6593406593406594,0.6593406593406594
+"Epistemology, Ethics, and Metaphysics",Moving Average,0.44020590276096894,0.44020590276096894
+"Epistemology, Ethics, and Metaphysics",Linear Regression,0.7775989306826425,0.7788437290062951
+"Epistemology, Ethics, and Metaphysics",Holt Damped,0.6130589765742003,0.613174668020993
+Ethics and Social Impacts of AI,Persistence,5.824175824175826,5.948293891307412
+Ethics and Social Impacts of AI,Moving Average,6.112213777412016,6.230596556288666
+Ethics and Social Impacts of AI,Linear Regression,3.838515864947521,3.920972901143767
+Ethics and Social Impacts of AI,Holt Damped,4.9110441402358225,5.0159166689437376
+Ethics in Business and Education,Persistence,0.6593406593406596,0.7924288517503275
+Ethics in Business and Education,Moving Average,0.4395604395604397,0.6214041713093621
+Ethics in Business and Education,Linear Regression,0.4193856803988981,0.5884884621392553
+Ethics in Business and Education,Holt Damped,0.46829284615976186,0.6362828997314476
+Evolutionary Algorithms and Applications,Persistence,1.6483516483516483,1.6520105910299898
+Evolutionary Algorithms and Applications,Moving Average,0.623356085911152,0.6329681240742949
+Evolutionary Algorithms and Applications,Linear Regression,0.20871052589112837,0.25518572687166236
+Evolutionary Algorithms and Applications,Holt Damped,0.49309882629185,0.5119088677466298
+Explainable Artificial Intelligence (XAI),Persistence,1.6483516483516483,1.6520105910299898
+Explainable Artificial Intelligence (XAI),Moving Average,1.4251827467686495,1.4294130606436661
+Explainable Artificial Intelligence (XAI),Linear Regression,0.3501194106920673,0.4162134024223159
+Explainable Artificial Intelligence (XAI),Holt Damped,0.34341388979096443,0.4279465346295821
+Face and Expression Recognition,Persistence,1.098901098901099,1.1206636293610517
+Face and Expression Recognition,Moving Average,1.2471962692227008,1.2664129969996618
+Face and Expression Recognition,Linear Regression,1.5722421240042155,1.5951536745380346
+Face and Expression Recognition,Holt Damped,1.4540372305249478,1.4730183787592888
+Face recognition and analysis,Persistence,1.5384615384615385,1.600024151490224
+Face recognition and analysis,Moving Average,0.8804118055219379,0.984041832103171
+Face recognition and analysis,Linear Regression,1.6295807716511728,1.733051930875887
+Face recognition and analysis,Holt Damped,1.6106701355306083,1.713845613510503
+Fault Detection and Control Systems,Persistence,0.43956043956043966,0.6216323351090529
+Fault Detection and Control Systems,Moving Average,0.43956043956043966,0.4631336775275207
+Fault Detection and Control Systems,Linear Regression,0.44145648771199475,0.44801758960574367
+Fault Detection and Control Systems,Holt Damped,0.4412751870676027,0.444239233912584
+Financial Distress and Bankruptcy Prediction,Persistence,0.43956043956043955,0.4914435115384153
+Financial Distress and Bankruptcy Prediction,Moving Average,0.7334075616013942,0.7656304568267545
+Financial Distress and Bankruptcy Prediction,Linear Regression,0.8410815811696742,0.856372518093742
+Financial Distress and Bankruptcy Prediction,Holt Damped,0.8330635411666183,0.848822069289094
+Fuzzy Logic and Control Systems,Persistence,0.6593406593406594,0.7924288517503274
+Fuzzy Logic and Control Systems,Moving Average,0.6593406593406594,0.8347982495660554
+Fuzzy Logic and Control Systems,Linear Regression,1.4245171128430825,1.5253544035866404
+Fuzzy Logic and Control Systems,Holt Damped,1.4099727760811482,1.5065944928202466
+Fuzzy and Soft Set Theory,Persistence,0.3296703296703296,0.34750303957894274
+Fuzzy and Soft Set Theory,Moving Average,0.1098901098901099,0.1551800458724332
+Fuzzy and Soft Set Theory,Linear Regression,0.18573069123729735,0.21130223968081902
+Fuzzy and Soft Set Theory,Holt Damped,0.18446222324428624,0.21031545414700895
+Gaussian Processes and Bayesian Inference,Persistence,0.4395604395604396,0.4395604395604396
+Gaussian Processes and Bayesian Inference,Moving Average,0.660147488341321,0.660147488341321
+Gaussian Processes and Bayesian Inference,Linear Regression,0.3798376122164611,0.3815924027276238
+Gaussian Processes and Bayesian Inference,Holt Damped,0.5063859850017138,0.5064900622622227
+Gene expression and cancer classification,Persistence,0.10989010989010985,0.15540808377726312
+Gene expression and cancer classification,Moving Average,0.10989010989010985,0.11578341938188011
+Gene expression and cancer classification,Linear Regression,0.10989010989010985,0.15540808377726312
+Gene expression and cancer classification,Holt Damped,0.10989010989010985,0.15540808377726312
+Graph Theory and Algorithms,Persistence,0.3296703296703297,0.3475030395789428
+Graph Theory and Algorithms,Moving Average,0.4773200367914024,0.4898063431339024
+Graph Theory and Algorithms,Linear Regression,0.6409933678656239,0.6453646263339556
+Graph Theory and Algorithms,Holt Damped,0.636289224136513,0.6408105391653868
+Hate Speech and Cyberbullying Detection,Persistence,0.4395604395604402,0.491443511538416
+Hate Speech and Cyberbullying Detection,Moving Average,0.6575656355392043,0.6933223709420601
+Hate Speech and Cyberbullying Detection,Linear Regression,0.4067951138435584,0.5523813522136889
+Hate Speech and Cyberbullying Detection,Holt Damped,0.2822758630974058,0.3794410049959478
+Heart Rate Variability and Autonomic Control,Persistence,1.0989010989010992,1.0989010989010992
+Heart Rate Variability and Autonomic Control,Moving Average,0.2930402930402932,0.2930402930402932
+Heart Rate Variability and Autonomic Control,Linear Regression,0.3897938820846314,0.38994909284056006
+Heart Rate Variability and Autonomic Control,Holt Damped,0.38636170693965705,0.38650466278837614
+Human Pose and Action Recognition,Persistence,0.0,0.0
+Human Pose and Action Recognition,Moving Average,5.551115123125783e-17,5.551115123125783e-17
+Human Pose and Action Recognition,Linear Regression,0.07184274364891222,0.07267710036567303
+Human Pose and Action Recognition,Holt Damped,0.03755868222870347,0.037696753639853614
+Hydrological Forecasting Using AI,Persistence,0.32967032967032966,0.3475030395789428
+Hydrological Forecasting Using AI,Moving Average,0.32967032967032966,0.3770509694194064
+Hydrological Forecasting Using AI,Linear Regression,0.3351446644398178,0.3757708530488682
+Hydrological Forecasting Using AI,Holt Damped,0.33160892932799735,0.3689564959497664
+Image Retrieval and Classification Techniques,Persistence,0.5494505494505495,0.560331814680526
+Image Retrieval and Classification Techniques,Moving Average,0.40244630553000604,0.4171796556477933
+Image Retrieval and Classification Techniques,Linear Regression,0.43025635646778954,0.4556996641602408
+Image Retrieval and Classification Techniques,Holt Damped,0.4230022167611022,0.44841771569826483
+Imbalanced Data Classification Techniques,Persistence,0.5494505494505493,0.6407639444884945
+Imbalanced Data Classification Techniques,Moving Average,0.7671330138290493,0.9436042428889088
+Imbalanced Data Classification Techniques,Linear Regression,0.492468251278817,0.6252730937483009
+Imbalanced Data Classification Techniques,Holt Damped,0.49416255473919923,0.6317751153736698
+Impact of AI and Big Data on Business and Society,Persistence,1.0989010989010988,1.281527888976989
+Impact of AI and Big Data on Business and Society,Moving Average,1.0246728308402315,1.2184763088882398
+Impact of AI and Big Data on Business and Society,Linear Regression,0.7418590953833355,0.9275669830790249
+Impact of AI and Big Data on Business and Society,Holt Damped,0.7132218676722969,0.9914963396259205
+Industrial Technology and Control Systems,Persistence,0.2197802197802197,0.2197802197802197
+Industrial Technology and Control Systems,Moving Average,0.21994158558035204,0.21994158558035204
+Industrial Technology and Control Systems,Linear Regression,0.23735564484463367,0.23746793143226338
+Industrial Technology and Control Systems,Holt Damped,0.23855757312285952,0.2386624000760637
+Inertial Sensor and Navigation,Persistence,0.5494505494505496,0.560331814680526
+Inertial Sensor and Navigation,Moving Average,0.5494505494505496,0.560205586478609
+Inertial Sensor and Navigation,Linear Regression,0.7562475458951737,0.9272041537123318
+Inertial Sensor and Navigation,Holt Damped,0.647092802795192,0.7754515710424893
+Information Retrieval and Search Behavior,Persistence,0.5494505494505495,0.5603318146805258
+Information Retrieval and Search Behavior,Moving Average,0.5500960126510789,0.5609647577043289
+Information Retrieval and Search Behavior,Linear Regression,0.39796571514633317,0.40838037864898274
+Information Retrieval and Search Behavior,Holt Damped,0.44756358464841894,0.4595463041628277
+Intelligent Tutoring Systems and Adaptive Learning,Persistence,0.3296703296703296,0.34750303957894263
+Intelligent Tutoring Systems and Adaptive Learning,Moving Average,0.1823433541495212,0.21289653603137393
+Intelligent Tutoring Systems and Adaptive Learning,Linear Regression,0.337936292782117,0.3607543673627857
+Intelligent Tutoring Systems and Adaptive Learning,Holt Damped,0.30996491417078376,0.330805485125255
+Internet Traffic Analysis and Secure E-voting,Persistence,1.2087912087912085,1.2137759359546436
+Internet Traffic Analysis and Secure E-voting,Moving Average,0.9167191105517096,0.9232820608580988
+Internet Traffic Analysis and Secure E-voting,Linear Regression,1.0113588076143145,1.0171027630499692
+Internet Traffic Analysis and Secure E-voting,Holt Damped,1.0019649016797563,1.0078859642585494
+Internet of Things and AI,Persistence,0.4395604395604396,0.49144351153841537
+Internet of Things and AI,Moving Average,0.43956043956043966,0.445570685565115
+Internet of Things and AI,Linear Regression,0.3973955559858683,0.42360018418808726
+Internet of Things and AI,Holt Damped,0.4296646466204604,0.46817406032888653
+IoT and Edge/Fog Computing,Persistence,0.43956043956043933,0.6216323351090525
+IoT and Edge/Fog Computing,Moving Average,0.5852737570799245,0.7319554294853048
+IoT and Edge/Fog Computing,Linear Regression,0.3863783059818373,0.5328957703352617
+IoT and Edge/Fog Computing,Holt Damped,0.38793138949950123,0.5391871872617323
+"Law, AI, and Intellectual Property",Persistence,1.4285714285714286,1.466116930123773
+"Law, AI, and Intellectual Property",Moving Average,1.135208403930871,1.1821085595748893
+"Law, AI, and Intellectual Property",Linear Regression,0.7616506107695638,0.8115478483997628
+"Law, AI, and Intellectual Property",Holt Damped,0.8977756517414199,0.951253517320688
+Lexicography and Language Studies,Persistence,0.5494505494505495,0.5603318146805258
+Lexicography and Language Studies,Moving Average,0.25657162221038876,0.27911437364516156
+Lexicography and Language Studies,Linear Regression,0.05496522567006713,0.055262234818352504
+Lexicography and Language Studies,Holt Damped,1.0412160344453816,1.0709006742298195
+Library Science and Information Systems,Persistence,0.21978021978021975,0.31081616755452635
+Library Science and Information Systems,Moving Average,0.21978021978021975,0.2316686930526285
+Library Science and Information Systems,Linear Regression,0.16145320660739135,0.22832931447279825
+Library Science and Information Systems,Holt Damped,0.1570491122353796,0.2221009844819282
+Linguistic research and analysis,Persistence,0.21978021978021975,0.31081616755452635
+Linguistic research and analysis,Moving Average,0.21978021978021975,0.23182223299986188
+Linguistic research and analysis,Linear Regression,0.2398783301866992,0.2505325577759219
+Linguistic research and analysis,Holt Damped,0.23919201304781876,0.25104255831639866
+"Logic, Reasoning, and Knowledge",Persistence,0.989010989010989,1.0425091187368283
+"Logic, Reasoning, and Knowledge",Moving Average,0.3296703296703294,0.34775902367117795
+"Logic, Reasoning, and Knowledge",Linear Regression,1.158547277490071,1.2958357185201868
+"Logic, Reasoning, and Knowledge",Holt Damped,0.3977046177317288,0.45715360282229506
+"Logic, programming, and type systems",Persistence,0.1098901098901099,0.1554080837772632
+"Logic, programming, and type systems",Moving Average,0.2564102564102564,0.27896604783384277
+"Logic, programming, and type systems",Linear Regression,0.307081807081816,0.33347977658610206
+"Logic, programming, and type systems",Holt Damped,0.3042979645431016,0.3306890016398526
+Lung Cancer Diagnosis and Treatment,Persistence,0.43956043956043966,0.49144351153841537
+Lung Cancer Diagnosis and Treatment,Moving Average,0.43956043956043966,0.46343954393345943
+Lung Cancer Diagnosis and Treatment,Linear Regression,0.4725597456874925,0.5420493761668151
+Lung Cancer Diagnosis and Treatment,Holt Damped,0.4705297915351326,0.5349841180717734
+Machine Learning and Algorithms,Persistence,0.9890109890109888,0.9950972679271886
+Machine Learning and Algorithms,Moving Average,0.9904632812121799,0.9965406904292761
+Machine Learning and Algorithms,Linear Regression,0.5028817242473929,0.5042237189644296
+Machine Learning and Algorithms,Holt Damped,0.7165209524554104,0.7218896265362563
+Machine Learning and Data Classification,Persistence,0.9890109890109886,0.9950972679271882
+Machine Learning and Data Classification,Moving Average,0.3317680850720497,0.34949377465705345
+Machine Learning and Data Classification,Linear Regression,0.24841861515870267,0.2738210754687164
+Machine Learning and Data Classification,Holt Damped,0.2076215466257858,0.23665733928115093
+Machine Learning and ELM,Persistence,0.0,0.0
+Machine Learning and ELM,Moving Average,0.6603088541414531,0.6603088541414531
+Machine Learning and ELM,Linear Regression,0.3063960024313014,0.36169106759498676
+Machine Learning and ELM,Holt Damped,0.28222245376337224,0.33846731473483077
+Machine Learning in Healthcare,Persistence,0.8791208791208793,0.9061770605753102
+Machine Learning in Healthcare,Moving Average,1.3937164157428479,1.4109389754761659
+Machine Learning in Healthcare,Linear Regression,2.04140108545388,2.0750122497336734
+Machine Learning in Healthcare,Holt Damped,1.6308556531531613,1.655954803826081
+Markov Chains and Monte Carlo Methods,Persistence,0.1098901098901099,0.1554080837772632
+Markov Chains and Monte Carlo Methods,Moving Average,0.11037420729050691,0.15575076849463126
+Markov Chains and Monte Carlo Methods,Linear Regression,0.1585835847950332,0.17708198263244146
+Markov Chains and Monte Carlo Methods,Holt Damped,0.10022641700162928,0.12573517669717346
+Medical Image Segmentation Techniques,Persistence,0.0,0.0
+Medical Image Segmentation Techniques,Moving Average,0.2922334640396316,0.2922334640396316
+Medical Image Segmentation Techniques,Linear Regression,0.23686616858421905,0.23757880137831172
+Medical Image Segmentation Techniques,Holt Damped,0.24095072967880804,0.24160118008755313
+Mental Health via Writing,Persistence,0.4395604395604396,0.4395604395604396
+Mental Health via Writing,Moving Average,0.36694582950089566,0.36694582950089566
+Mental Health via Writing,Linear Regression,0.4210665741502651,0.42208925141836656
+Mental Health via Writing,Holt Damped,0.5680132146550718,0.5686555067088221
+Metaheuristic Optimization Algorithms Research,Persistence,4.065934065934066,4.067418796334449
+Metaheuristic Optimization Algorithms Research,Moving Average,2.8986138677768616,2.9006961562218123
+Metaheuristic Optimization Algorithms Research,Linear Regression,1.4104581175066975,1.4195809812013438
+Metaheuristic Optimization Algorithms Research,Holt Damped,2.1518163715513206,2.1518263803924693
+Misinformation and Its Impacts,Persistence,0.5494505494505496,0.6407639444884947
+Misinformation and Its Impacts,Moving Average,0.3296703296703298,0.41734964374069355
+Misinformation and Its Impacts,Linear Regression,0.37183924738990853,0.38769584674510427
+Misinformation and Its Impacts,Holt Damped,0.3411070415907403,0.43298042228236805
+Modular Robots and Swarm Intelligence,Persistence,0.32967032967032966,0.4662242513317896
+Modular Robots and Swarm Intelligence,Moving Average,0.32967032967032966,0.33171694795069256
+Modular Robots and Swarm Intelligence,Linear Regression,0.32965822723531973,0.329891240559269
+Modular Robots and Swarm Intelligence,Holt Damped,0.3307483088265042,0.3311679048792333
+Multi-Agent Systems and Negotiation,Persistence,0.0,0.0
+Multi-Agent Systems and Negotiation,Moving Average,0.4406900001613656,0.4406900001613656
+Multi-Agent Systems and Negotiation,Linear Regression,0.6634501083840019,0.6835930458821816
+Multi-Agent Systems and Negotiation,Holt Damped,0.09010270801649778,0.10123551253957148
+Multi-Criteria Decision Making,Persistence,0.3296703296703296,0.34750303957894274
+Multi-Criteria Decision Making,Moving Average,0.1098901098901099,0.1551800458724332
+Multi-Criteria Decision Making,Linear Regression,0.09528650497813414,0.09874354235741432
+Multi-Criteria Decision Making,Holt Damped,0.09580341355330828,0.0984872144469052
+Multimodal Machine Learning Applications,Persistence,0.3296703296703296,0.46622425133178946
+Multimodal Machine Learning Applications,Moving Average,0.40244630553000593,0.5202360570930226
+Multimodal Machine Learning Applications,Linear Regression,0.2545303448387355,0.275902066111453
+Multimodal Machine Learning Applications,Holt Damped,0.25664001113924895,0.27430915555190455
+Music and Audio Processing,Persistence,0.6593406593406593,0.7924288517503273
+Music and Audio Processing,Moving Average,0.4395604395604395,0.4458376740216565
+Music and Audio Processing,Linear Regression,0.3936639718577923,0.44731465889617883
+Music and Audio Processing,Holt Damped,0.42622301360171294,0.4312236954185557
+Natural Language Processing Techniques,Persistence,0.8791208791208791,0.9061770605753099
+Natural Language Processing Techniques,Moving Average,0.8791208791208791,1.0595348846599983
+Natural Language Processing Techniques,Linear Regression,1.1569443772087342,1.1876232700838192
+Natural Language Processing Techniques,Holt Damped,1.1487754906625662,1.1712852274280503
+Network Security and Intrusion Detection,Persistence,0.4395604395604395,0.49144351153841537
+Network Security and Intrusion Detection,Moving Average,0.4395604395604395,0.4395615058529797
+Network Security and Intrusion Detection,Linear Regression,0.40467718771682976,0.4208589668490171
+Network Security and Intrusion Detection,Holt Damped,0.405772566027738,0.42037069813083033
+Neural Networks and Applications,Persistence,0.10989010989010994,0.15540808377726326
+Neural Networks and Applications,Moving Average,0.5523551338529304,0.563180282099213
+Neural Networks and Applications,Linear Regression,0.34561192600840673,0.35990803867792703
+Neural Networks and Applications,Holt Damped,0.3174090620210712,0.3311520001220378
+Neural Networks and Reservoir Computing,Persistence,1.098901098901099,1.1206636293610517
+Neural Networks and Reservoir Computing,Moving Average,0.6580497329396009,0.6937815189442003
+Neural Networks and Reservoir Computing,Linear Regression,0.7034365536568201,0.7397861213140916
+Neural Networks and Reservoir Computing,Holt Damped,0.7053926866502741,0.7415448528034974
+Online Learning and Analytics,Persistence,0.5494505494505493,0.6407639444884943
+Online Learning and Analytics,Moving Average,0.4755450129899468,0.5786411544684256
+Online Learning and Analytics,Linear Regression,0.524914879540431,0.6258065964055131
+Online Learning and Analytics,Holt Damped,0.5270627158740068,0.6274051675738972
+Optimal Experimental Design Methods,Persistence,0.10989010989010985,0.15540808377726312
+Optimal Experimental Design Methods,Moving Average,0.10989010989010985,0.11593680749245593
+Optimal Experimental Design Methods,Linear Regression,0.09892933791612214,0.09948679071396083
+Optimal Experimental Design Methods,Holt Damped,0.099237201256352,0.09965479212073834
+Optimization and Variational Analysis,Persistence,0.5494505494505495,0.5603318146805258
+Optimization and Variational Analysis,Moving Average,0.25657162221038876,0.27911437364516156
+Optimization and Variational Analysis,Linear Regression,0.2395031547013936,0.2666537391346548
+Optimization and Variational Analysis,Holt Damped,0.6275108963451743,0.6519544227966788
+Philosophy and Theoretical Science,Persistence,0.3296703296703297,0.34750303957894285
+Philosophy and Theoretical Science,Moving Average,0.32950896387019735,0.34734995828770654
+Philosophy and Theoretical Science,Linear Regression,0.2648900292072175,0.2983728481370593
+Philosophy and Theoretical Science,Holt Damped,0.2600804249948356,0.29369839809144965
+Philosophy of Biology and Scientific Explanation,Persistence,0.1098901098901099,0.1554080837772632
+Philosophy of Biology and Scientific Explanation,Moving Average,0.1098901098901099,0.15529402284448754
+Philosophy of Biology and Scientific Explanation,Linear Regression,0.11906375562763256,0.1323136730244694
+Philosophy of Biology and Scientific Explanation,Holt Damped,0.11267079612338302,0.14053633844883254
+Phonetics and Phonology Research,Persistence,0.3296703296703297,0.34750303957894285
+Phonetics and Phonology Research,Moving Average,0.25705571961078577,0.2795594377521162
+Phonetics and Phonology Research,Linear Regression,0.17026915815463223,0.17328297564235093
+Phonetics and Phonology Research,Holt Damped,0.16207013461138453,0.17595766909318425
+"Privacy, Security, and Data Protection",Persistence,0.7692307692307687,0.7770404188863155
+"Privacy, Security, and Data Protection",Moving Average,0.6236788175114165,0.6332859572610933
+"Privacy, Security, and Data Protection",Linear Regression,0.15925190815058743,0.22120638105312646
+"Privacy, Security, and Data Protection",Holt Damped,0.3212963255114979,0.3443478995887426
+Privacy-Preserving Technologies in Data,Persistence,0.9890109890109886,1.1313879275809884
+Privacy-Preserving Technologies in Data,Moving Average,0.7025866937761207,0.8919215035880514
+Privacy-Preserving Technologies in Data,Linear Regression,1.497536482117947,1.5119448141131795
+Privacy-Preserving Technologies in Data,Holt Damped,2.0085998577172206,2.0260488003486086
+"Psychiatry, Mental Health, Neuroscience",Persistence,0.6593406593406594,0.6950060791578857
+"Psychiatry, Mental Health, Neuroscience",Moving Average,0.43923770796017503,0.491154872826026
+"Psychiatry, Mental Health, Neuroscience",Linear Regression,0.7272447327513762,0.7735805217409492
+"Psychiatry, Mental Health, Neuroscience",Holt Damped,0.7155452602453098,0.7616725596777109
+Radar Systems and Signal Processing,Persistence,0.10989010989010989,0.15540808377726317
+Radar Systems and Signal Processing,Moving Average,0.32967032967032966,0.3475030395789428
+Radar Systems and Signal Processing,Linear Regression,0.6785821862914316,0.7048051875415087
+Radar Systems and Signal Processing,Holt Damped,0.6689599778998546,0.694946408618
+Radiomics and Machine Learning in Medical Imaging,Persistence,0.43956043956044,0.6216323351090534
+Radiomics and Machine Learning in Medical Imaging,Moving Average,0.43956043956044,0.5268581265693463
+Radiomics and Machine Learning in Medical Imaging,Linear Regression,0.6229325006858366,0.6660212606253917
+Radiomics and Machine Learning in Medical Imaging,Holt Damped,0.6177582993359694,0.6530961060043085
+Recommender Systems and Techniques,Persistence,0.6593406593406593,0.7924288517503275
+Recommender Systems and Techniques,Moving Average,0.6593406593406593,0.6593408370562743
+Recommender Systems and Techniques,Linear Regression,0.5933581836665548,0.6815962998593901
+Recommender Systems and Techniques,Holt Damped,0.5952585990258751,0.6788892437462183
+Reinforcement Learning in Robotics,Persistence,0.4395604395604391,0.49144351153841487
+Reinforcement Learning in Robotics,Moving Average,0.5100772942182628,0.5554117311361597
+Reinforcement Learning in Robotics,Linear Regression,0.11146746058641166,0.1231785639626029
+Reinforcement Learning in Robotics,Holt Damped,0.11451500873939024,0.13234922801639218
+Research Data Management Practices,Persistence,0.10989010989010985,0.15540808377726312
+Research Data Management Practices,Moving Average,0.18331154895031548,0.2137263676531848
+Research Data Management Practices,Linear Regression,0.1949366101348492,0.22653186189675031
+Research Data Management Practices,Holt Damped,0.18654375174561422,0.2174983198927028
+Robot Manipulation and Learning,Persistence,0.43956043956043966,0.43956043956043966
+Robot Manipulation and Learning,Moving Average,0.3658162688999694,0.3658162688999694
+Robot Manipulation and Learning,Linear Regression,0.4218075121158803,0.42187042821777027
+Robot Manipulation and Learning,Holt Damped,0.4322110301451116,0.43222419908701043
+Robotic Path Planning Algorithms,Persistence,0.6593406593406593,0.6950060791578856
+Robotic Path Planning Algorithms,Moving Average,0.6593406593406593,0.7212661378276397
+Robotic Path Planning Algorithms,Linear Regression,0.70702021913475,0.7079777427196736
+Robotic Path Planning Algorithms,Holt Damped,0.7047758378274148,0.7063154535244445
+Robotics and Sensor-Based Localization,Persistence,0.2197802197802197,0.2197802197802197
+Robotics and Sensor-Based Localization,Moving Average,0.14635878072001413,0.14635878072001413
+Robotics and Sensor-Based Localization,Linear Regression,0.2165932452276145,0.21661669068894138
+Robotics and Sensor-Based Localization,Holt Damped,0.21490117849318502,0.21495655738227748
+Rough Sets and Fuzzy Logic,Persistence,0.10989010989010985,0.15540808377726312
+Rough Sets and Fuzzy Logic,Moving Average,0.10989010989010983,0.1158343465263142
+Rough Sets and Fuzzy Logic,Linear Regression,0.09707363121459912,0.1117980864491747
+Rough Sets and Fuzzy Logic,Holt Damped,0.10989010989010985,0.15540808377726312
+Scheduling and Optimization Algorithms,Persistence,0.32967032967032966,0.34750303957894274
+Scheduling and Optimization Algorithms,Moving Average,0.329831695470462,0.3476561283633297
+Scheduling and Optimization Algorithms,Linear Regression,0.16441157960981878,0.19093460631456663
+Scheduling and Optimization Algorithms,Holt Damped,0.20261029600434677,0.22869279050930438
+Security and Verification in Computing,Persistence,0.3296703296703297,0.46622425133178963
+Security and Verification in Computing,Moving Average,0.3296703296703297,0.3774431955704328
+Security and Verification in Computing,Linear Regression,0.35198184096865226,0.4408939330288139
+Security and Verification in Computing,Holt Damped,0.2900218929346885,0.3757218143653734
+Seismic Waves and Analysis,Persistence,0.21978021978021983,0.31081616755452646
+Seismic Waves and Analysis,Moving Average,0.21978021978021983,0.2641429505834425
+Seismic Waves and Analysis,Linear Regression,0.23259669845573056,0.26014459556119646
+Seismic Waves and Analysis,Holt Damped,0.22543252444388634,0.23837106682294615
+Seismology and Earthquake Studies,Persistence,0.5494505494505495,0.560331814680526
+Seismology and Earthquake Studies,Moving Average,0.47667457359087334,0.48917735573072196
+Seismology and Earthquake Studies,Linear Regression,0.5129670867556351,0.5234734100665971
+Seismology and Earthquake Studies,Holt Damped,0.5402845616693408,0.5507007946392646
+Semantic Web and Ontologies,Persistence,1.6483516483516487,1.6809954440415777
+Semantic Web and Ontologies,Moving Average,1.2104048667925325,1.2544968982903033
+Semantic Web and Ontologies,Linear Regression,0.7933065466104368,1.103575033450864
+Semantic Web and Ontologies,Holt Damped,0.6298095859873462,0.6504481902817979
+Sentiment Analysis and Opinion Mining,Persistence,2.417582417582416,2.6556144996911137
+Sentiment Analysis and Opinion Mining,Moving Average,2.63123073695761,2.8514836166943924
+Sentiment Analysis and Opinion Mining,Linear Regression,1.4090744057703741,1.6243937323110715
+Sentiment Analysis and Opinion Mining,Holt Damped,1.8335432923361976,2.193917570086361
+Simulation Techniques and Applications,Persistence,0.2197802197802198,0.3108161675545264
+Simulation Techniques and Applications,Moving Average,0.2197802197802198,0.26396406788784305
+Simulation Techniques and Applications,Linear Regression,0.28331262472233,0.3324916924654763
+Simulation Techniques and Applications,Holt Damped,0.27770826298871676,0.3284014328835951
+Smart Agriculture and AI,Persistence,0.10989010989010992,0.15540808377726323
+Smart Agriculture and AI,Moving Average,0.10989010989010992,0.15518004587243328
+Smart Agriculture and AI,Linear Regression,0.09887285988607572,0.09971849668764587
+Smart Agriculture and AI,Holt Damped,0.1063945996629074,0.11378590494198258
+Smart Grid Security and Resilience,Persistence,0.10989010989010985,0.15540808377726312
+Smart Grid Security and Resilience,Moving Average,0.11005147569024219,0.15552222848602829
+Smart Grid Security and Resilience,Linear Regression,0.20236078165594018,0.23666800248108072
+Smart Grid Security and Resilience,Holt Damped,0.1640344984895466,0.19960051843824148
+Social Robot Interaction and HRI,Persistence,0.43956043956043966,0.6216323351090529
+Social Robot Interaction and HRI,Moving Average,0.43956043956043966,0.44567679903454865
+Social Robot Interaction and HRI,Linear Regression,0.42304464991689794,0.42318630552982756
+Social Robot Interaction and HRI,Holt Damped,0.4334196893496127,0.4349088371294636
+Spam and Phishing Detection,Persistence,0.9890109890109893,0.9950972679271889
+Spam and Phishing Detection,Moving Average,0.5497732810508141,0.5606482826238193
+Spam and Phishing Detection,Linear Regression,0.7363215590087921,0.7526063224082761
+Spam and Phishing Detection,Holt Damped,0.7295930629387356,0.745741218044552
+Speech Recognition and Synthesis,Persistence,0.32967032967032983,0.4662242513317898
+Speech Recognition and Synthesis,Moving Average,0.7740717432347384,0.8413498617931845
+Speech Recognition and Synthesis,Linear Regression,0.6727219183166242,0.741461995551262
+Speech Recognition and Synthesis,Holt Damped,0.675193581901846,0.7439227662538941
+Speech and Audio Processing,Persistence,0.32967032967032983,0.4662242513317898
+Speech and Audio Processing,Moving Average,0.6987139145729455,0.772582462060066
+Speech and Audio Processing,Linear Regression,0.47099584214120593,0.5597361044004191
+Speech and Audio Processing,Holt Damped,0.48106003585293267,0.5694544713618864
+Speech and dialogue systems,Persistence,0.10989010989011017,0.1554080837772636
+Speech and dialogue systems,Moving Average,0.6246470123122105,0.634239486505083
+Speech and dialogue systems,Linear Regression,0.2943137381463712,0.2951485995546779
+Speech and dialogue systems,Holt Damped,0.3074067727734304,0.3084066073095653
+Stability and Control of Uncertain Systems,Persistence,0.21978021978021983,0.31081616755452646
+Stability and Control of Uncertain Systems,Moving Average,0.21978021978021983,0.3105880456889751
+Stability and Control of Uncertain Systems,Linear Regression,0.3305175001210345,0.38332915803662676
+Stability and Control of Uncertain Systems,Holt Damped,0.32713154189529725,0.38078610981385186
+Statistical Methods and Applications,Persistence,0.2197802197802198,0.2197802197802198
+Statistical Methods and Applications,Moving Average,0.22010295138048444,0.22010295138048444
+Statistical Methods and Applications,Linear Regression,0.034762227493501996,0.0381907422549541
+Statistical Methods and Applications,Holt Damped,0.10509228867581696,0.10554298189541948
+Statistical Methods and Bayesian Inference,Persistence,0.10989010989010985,0.15540808377726312
+Statistical Methods and Bayesian Inference,Moving Average,0.11021284149037457,0.1556364567864575
+Statistical Methods and Bayesian Inference,Linear Regression,0.10989010989010985,0.15540808377726312
+Statistical Methods and Bayesian Inference,Holt Damped,0.09283758653247406,0.11750990336800098
+Statistical Methods and Inference,Persistence,0.21978021978021983,0.31081616755452646
+Statistical Methods and Inference,Moving Average,0.5133046102209098,0.5583770839501581
+Statistical Methods and Inference,Linear Regression,0.3628821007675634,0.42522539069105475
+Statistical Methods and Inference,Holt Damped,0.38939366150065347,0.44800312865770825
+Stochastic Gradient Optimization Techniques,Persistence,0.8791208791208793,0.9061770605753102
+Stochastic Gradient Optimization Techniques,Moving Average,0.8079585612625262,0.8373173721618661
+Stochastic Gradient Optimization Techniques,Linear Regression,0.7780601679280263,0.8251937504919059
+Stochastic Gradient Optimization Techniques,Holt Damped,0.7690500554227633,0.8161256361553442
+Stock Market Forecasting Methods,Persistence,1.2087912087912087,1.213775935954644
+Stock Market Forecasting Methods,Moving Average,1.2084684771909442,1.2134545300982067
+Stock Market Forecasting Methods,Linear Regression,1.0307832158052421,1.0387314417024487
+Stock Market Forecasting Methods,Holt Damped,1.0763869142245015,1.0829008206310387
+"Syntax, Semantics, Linguistic Variation",Persistence,0.8791208791208792,0.9061770605753101
+"Syntax, Semantics, Linguistic Variation",Moving Average,1.099546562101628,1.1212965652476383
+"Syntax, Semantics, Linguistic Variation",Linear Regression,0.4503706034542879,0.5454090227241833
+"Syntax, Semantics, Linguistic Variation",Holt Damped,0.7141838797302966,0.7581888058301396
+Target Tracking and Data Fusion in Sensor Networks,Persistence,0.5494505494505495,0.6407639444884946
+Target Tracking and Data Fusion in Sensor Networks,Moving Average,0.5494505494505495,0.5787648015877043
+Target Tracking and Data Fusion in Sensor Networks,Linear Regression,1.4852578894428905,1.5346864721336744
+Target Tracking and Data Fusion in Sensor Networks,Holt Damped,1.1918656811390747,1.2398447029565671
+Text and Document Classification Technologies,Persistence,1.2087912087912085,1.432791737407175
+Text and Document Classification Technologies,Moving Average,1.2087912087912085,1.3003318456032253
+Text and Document Classification Technologies,Linear Regression,1.1846468509464114,1.30560793678765
+Text and Document Classification Technologies,Holt Damped,1.2019538708940574,1.2893954554726974
+Time Series Analysis and Forecasting,Persistence,0.43956043956043966,0.49144351153841537
+Time Series Analysis and Forecasting,Moving Average,0.5124977812202482,0.5576354730128986
+Time Series Analysis and Forecasting,Linear Regression,0.5727880782946886,0.6154853062493575
+Time Series Analysis and Forecasting,Holt Damped,0.5707851706938795,0.6124179968073422
+Topic Modeling,Persistence,2.967032967032968,2.9690672716717144
+Topic Modeling,Moving Average,2.5187587742653834,2.521154814601935
+Topic Modeling,Linear Regression,1.2415282954930964,1.2434243411905912
+Topic Modeling,Holt Damped,1.8742400576924974,1.8752094617651132
+Topology Optimization in Engineering,Persistence,0.10989010989010985,0.15540808377726312
+Topology Optimization in Engineering,Moving Average,0.3299930612705944,0.3478092246309731
+Topology Optimization in Engineering,Linear Regression,0.1561496506430441,0.18583718740497207
+Topology Optimization in Engineering,Holt Damped,0.17827584429007542,0.20790722134063241
+Translation Studies and Practices,Persistence,0.21978021978021983,0.31081616755452646
+Translation Studies and Practices,Moving Average,0.21978021978021983,0.21978027901875813
+Translation Studies and Practices,Linear Regression,0.27104210033725534,0.3830547688885214
+Translation Studies and Practices,Holt Damped,0.2618253450356038,0.34835296712810915
+Vehicle Routing Optimization Methods,Persistence,0.6593406593406593,0.6593406593406593
+Vehicle Routing Optimization Methods,Moving Average,0.43972180536057187,0.43972180536057187
+Vehicle Routing Optimization Methods,Linear Regression,0.5085160801019839,0.5093581015546265
+Vehicle Routing Optimization Methods,Holt Damped,0.5141357078828455,0.5149132373116001
+Video Surveillance and Tracking Methods,Persistence,0.43956043956043955,0.4914435115384153
+Video Surveillance and Tracking Methods,Moving Average,0.29320165884042537,0.3664294717314901
+Video Surveillance and Tracking Methods,Linear Regression,0.49213072781354505,0.5352952321934268
+Video Surveillance and Tracking Methods,Holt Damped,0.48320559653403217,0.529427280277
+Wireless Signal Modulation Classification,Persistence,0.3296703296703296,0.46622425133178946
+Wireless Signal Modulation Classification,Moving Average,0.3296703296703296,0.34806842480653005
+Wireless Signal Modulation Classification,Linear Regression,0.42003114359947546,0.48456275138896715
+Wireless Signal Modulation Classification,Holt Damped,0.4086508288876848,0.47600018990384996
+earthquake and tectonic studies,Persistence,0.7692307692307693,0.7770404188863159
+earthquake and tectonic studies,Moving Average,0.4030917687305353,0.41780235790379616
+earthquake and tectonic studies,Linear Regression,0.3439969232920742,0.36646977837381917
+earthquake and tectonic studies,Holt Damped,0.34598198132464253,0.3681791173720249
+linguistics and terminology studies,Persistence,0.32967032967032966,0.34750303957894274
+linguistics and terminology studies,Moving Average,0.1098901098901099,0.15540808377726317
+linguistics and terminology studies,Linear Regression,0.2121382044289538,0.23975327368650048
+linguistics and terminology studies,Holt Damped,0.21277144544868742,0.2402733837306684
